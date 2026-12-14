@@ -191,6 +191,35 @@ footer small{display:block;margin-top:30px;opacity:.6}
     flex-wrap: wrap;
 }
 
+/* MOBILE ONLY - SHOW BUTTONS ABOVE BOTTOM */
+@media (max-width: 760px) {
+
+    .hero-bottom {
+        position: absolute !important;
+        bottom: 110px !important;
+        left: 0;
+        width: 100%;
+        display: flex !important;
+        justify-content: center;
+        z-index: 10 !important;
+        padding: 0 15px;
+    }
+
+    .hero-bottom .btns {
+        display: flex !important;
+        flex-direction: row;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .hero-bottom .btn {
+        padding: 12px 18px;
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+}
+
 </style>
 </head>
 <body>
@@ -209,7 +238,12 @@ footer small{display:block;margin-top:30px;opacity:.6}
     <h1>Sri Venkataramana Temple</h1>
     <p>Mooduvenupura, the abode of Lord Venkataramana, together with the wish-fulfilling Sri Hanuman Temple.</p>
   </div>
-
+<div class="hero-bottom">
+    <div class="btns">
+        <a class="btn" href="#seva">Offer Seva</a>
+        <a class="btn ghost" href="#visit">Plan Your Visit</a>
+    </div>
+</div>
   <!-- Buttons at bottom -->
   <div class="hero-bottom">
     <div class="btns">
