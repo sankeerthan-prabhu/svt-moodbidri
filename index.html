@@ -248,10 +248,18 @@ footer small{display:block;margin-top:30px;opacity:.6}
         white-space: nowrap;
     }
 }
+#loader{position:fixed;inset:0;z-index:100;background:var(--maroon);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;color:#f3dfae;font:600 22px var(--serif);transition:opacity .5s,visibility .5s}
+#loader img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:2px solid var(--gold);animation:pulse 1.4s ease-in-out infinite}
+#loader.done{opacity:0;visibility:hidden}
+@keyframes pulse{50%{transform:scale(1.1);opacity:.75}}
 
 </style>
 </head>
 <body>
+<div id="loader">
+  <img src="hanuman-arch.jpg" alt="">
+  <span>Sri Venkataramana Temple</span>
+</div>
 <header><b><a class="brand-link" href="./" aria-label="Sri Venkataramana Temple home">Sri Venkataramana Temple</a></b><nav><a href="#about">About</a><a href="#temples">Temples</a><a href="#festivals">Festivals</a><a href="#seva">Seva</a><a href="#rates">Rates</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a></nav></header>
 
 
@@ -385,6 +393,19 @@ lb.addEventListener('click',function(){lb.classList.remove('on')});
 document.querySelectorAll('.chips button').forEach(function(b){b.addEventListener('click',function(){
 document.querySelectorAll('.chips button').forEach(function(x){x.classList.toggle('on',x===b)});
 document.querySelectorAll('#galx [data-g]').forEach(function(f){f.style.display=(b.dataset.f==='all'||f.dataset.g.indexOf(b.dataset.f)>-1)?'':'none'})})});
+</script>
+<script>
+const L=document.getElementById('loader');
+const hide=()=>L.classList.add('done');
+window.addEventListener('load',hide);
+setTimeout(hide,4000); // safety: never block more than 4s
+
+// Load the hero video only after the page is ready
+const v=document.querySelector('.hero video');
+const s=v.querySelector('source');
+window.addEventListener('load',()=>{
+  s.src=s.dataset.src; v.load(); v.play().catch(()=>{});
+});
 </script>
 </body>
 </html>
