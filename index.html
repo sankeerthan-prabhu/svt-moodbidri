@@ -98,6 +98,13 @@ footer small{display:block;margin-top:30px;opacity:.6}
 .don{margin-top:24px;display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;background:linear-gradient(135deg,#4a0f12,#7a2412);color:#fbeed2;border-radius:26px;padding:30px}
 .don img{width:280px;max-width:100%;border-radius:16px;display:block}.don h3{font-size:36px;color:#fff;margin:6px 0 8px}.don p{margin:0;opacity:.9;max-width:480px}
 @media(max-width:760px){.rates,.don{grid-template-columns:1fr}.don{padding:22px}.don img{margin:0 auto}}
+/* Hero: text lower and smaller so the deity's face stays visible */
+.hero{align-items:flex-end}
+.hero .in{padding:0 20px clamp(70px,13vh,130px);max-width:760px}
+.hero h2{font-size:clamp(30px,4.6vw,56px);margin:10px 0 8px;text-shadow:0 2px 16px #000a}
+.hero p{font-size:clamp(14px,1.4vw,17px);margin:0 0 20px;text-shadow:0 1px 8px #000b}
+.hero::after{background:linear-gradient(#1a050555,#1a050500 35%,#1a0505e6)}
+.hero .btn{padding:11px 22px;font-size:14px}
 </style>
 </head>
 <body>
