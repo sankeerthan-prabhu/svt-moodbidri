@@ -162,10 +162,40 @@ footer small{display:block;margin-top:30px;opacity:.6}
 .don{margin-top:24px;display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;background:linear-gradient(135deg,#4a0f12,#7a2412);color:#fbeed2;border-radius:26px;padding:30px}
 .don img{width:280px;max-width:100%;border-radius:16px;display:block}.don h3{font-size:36px;color:#fff;margin:6px 0 8px}.don p{margin:0;opacity:.9;max-width:480px}
 @media(max-width:760px){.rates,.don{grid-template-columns:1fr}.don{padding:22px}.don img{margin:0 auto}}
+
+.hero .in {
+    position: absolute !important;
+    top: 12% !important;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 760px;
+    padding: 0 20px !important;
+    z-index: 3;
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 45px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    z-index: 5;
+}
+
+.hero-bottom .btns {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
 </style>
 </head>
 <body>
 <header><b>Sri Venkataramana Temple</b><nav><a href="#about">About</a><a href="#temples">Temples</a><a href="#festivals">Festivals</a><a href="#seva">Seva</a><a href="#rates">Rates</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a></nav></header>
+
 
 
 <div class="hero">
@@ -173,12 +203,14 @@ footer small{display:block;margin-top:30px;opacity:.6}
     <source src="videos/hero.mp4" type="video/mp4">
   </video>
 
+  <!-- Heading and description at top -->
   <div class="in">
     <div class="eyebrow">Moodbidri · Dakshina Kannada</div>
     <h1>Sri Venkataramana Temple</h1>
     <p>Mooduvenupura, the abode of Lord Venkataramana, together with the wish-fulfilling Sri Hanuman Temple.</p>
   </div>
 
+  <!-- Buttons at bottom -->
   <div class="hero-bottom">
     <div class="btns">
       <a class="btn" href="#seva">Offer Seva</a>
@@ -186,6 +218,7 @@ footer small{display:block;margin-top:30px;opacity:.6}
     </div>
   </div>
 </div>
+
 
 
 <div class="tick"><div>
