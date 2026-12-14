@@ -8,6 +8,8 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
 <style>
 :root{--bg:#fbf5ea;--card:#fff;--ink:#2a1410;--mute:#6f5a52;--maroon:#4a0f12;--saffron:#e8871e;--gold:#c9a24b;--line:#e8dcc4;
@@ -163,24 +165,26 @@ footer small{display:block;margin-top:30px;opacity:.6}
 .don img{width:280px;max-width:100%;border-radius:16px;display:block}.don h3{font-size:36px;color:#fff;margin:6px 0 8px}.don p{margin:0;opacity:.9;max-width:480px}
 @media(max-width:760px){.rates,.don{grid-template-columns:1fr}.don{padding:22px}.don img{margin:0 auto}}
 
+
+/* HERO TEXT AND BUTTON POSITIONING */
 .hero .in {
-    position: absolute !important;
-    top: 12% !important;
+    position: absolute;
+    top: 12%;
     left: 50%;
     transform: translateX(-50%);
-    width: 100%;
-    max-width: 760px;
-    padding: 0 20px !important;
+    width: min(100%, 800px);
+    padding: 0 20px;
     z-index: 3;
 }
 
 .hero-bottom {
     position: absolute;
-    bottom: 45px;
     left: 0;
-    width: 100%;
+    right: 0;
+    bottom: 45px;
     display: flex;
     justify-content: center;
+    padding: 0 16px;
     z-index: 5;
 }
 
@@ -191,33 +195,47 @@ footer small{display:block;margin-top:30px;opacity:.6}
     flex-wrap: wrap;
 }
 
-/* MOBILE ONLY - SHOW BUTTONS ABOVE BOTTOM */
+/* MOBILE LAYOUT ONLY - DESKTOP IS UNCHANGED */
 @media (max-width: 760px) {
+    .hero {
+        height: 100svh;
+        min-height: 650px;
+    }
+
+    .hero .in {
+        top: 12%;
+        padding: 0 18px;
+    }
+
+    .hero .eyebrow {
+        font-size: 10px;
+        letter-spacing: .16em;
+    }
+
+    .hero h1 {
+        font-size: clamp(32px, 8vw, 42px);
+        line-height: 1.08;
+    }
+
+    .hero p {
+        font-size: 15px;
+        line-height: 1.5;
+    }
 
     .hero-bottom {
-        position: absolute !important;
-        bottom: 110px !important;
-        left: 0;
-        width: 100%;
-        display: flex !important;
-        justify-content: center;
-        z-index: 10 !important;
-        padding: 0 15px;
+        bottom: 110px;
     }
 
     .hero-bottom .btns {
-        display: flex !important;
         flex-direction: row;
-        justify-content: center;
         gap: 10px;
     }
 
     .hero-bottom .btn {
-        padding: 12px 18px;
+        padding: 11px 16px;
         font-size: 13px;
         white-space: nowrap;
     }
-
 }
 
 </style>
@@ -228,7 +246,7 @@ footer small{display:block;margin-top:30px;opacity:.6}
 
 
 <div class="hero">
-  <video autoplay muted loop playsinline>
+  <video autoplay muted loop playsinline preload="metadata" poster="images/utsava-2.jpg">
     <source src="videos/hero.mp4" type="video/mp4">
   </video>
 
@@ -244,13 +262,6 @@ footer small{display:block;margin-top:30px;opacity:.6}
         <a class="btn ghost" href="#visit">Plan Your Visit</a>
     </div>
 </div>
-  <!-- Buttons at bottom -->
-  <div class="hero-bottom">
-    <div class="btns">
-      <a class="btn" href="#seva">Offer Seva</a>
-      <a class="btn ghost" href="#visit">Plan Your Visit</a>
-    </div>
-  </div>
 </div>
 
 
@@ -278,14 +289,14 @@ footer small{display:block;margin-top:30px;opacity:.6}
       <div><b>Kashi Math Lineage</b><span>Renewed in 1936 by HH Srimad Sukrateendra Teertha Swamiji.</span></div>
     </div>
   </div>
-  <div class="slot" style="min-height:460px"><img src="images/utsava-2.jpg" alt="Utsava Moorthy of Sri Venkataramana in festival alankara"></div>
+  <div class="slot" style="min-height:460px"><img loading="lazy" decoding="async" src="images/utsava-2.jpg" alt="Utsava Moorthy of Sri Venkataramana in festival alankara"></div>
 </div></section>
 
 <section id="temples" class="alt"><div class="wrap">
   <div class="eyebrow">Two Shrines, One Seva</div><h2>Our Temples</h2>
   <div class="cards">
-    <article><div class="slot"><img src="images/gold-sanctum.jpg" alt="Sri Venkataramana Temple"></div><div class="t"><h3>Sri Venkataramana Temple</h3><p>Copper roof, finely carved wooden doors and matchless carvings in black stone and wood make this a true architectural masterpiece. Kartika Deepotsava, Ekaha Bhajanotsava and Pratishta Vardhanthi are celebrated here.</p></div></article>
-    <article><div class="slot"><img src="images/hanuman-silver.jpg" alt="Sri Hanuman Temple"></div><div class="t"><h3>Sri Hanuman Temple</h3><p>A history of more than nine centuries. The idol is said to be a gift of the Vijayanagara rulers, and devotees of all communities offer tender coconuts, about 5,000 a day, for wishes fulfilled.</p></div></article>
+    <article><div class="slot"><img loading="lazy" decoding="async" src="images/gold-sanctum.jpg" alt="Sri Venkataramana Temple"></div><div class="t"><h3>Sri Venkataramana Temple</h3><p>Copper roof, finely carved wooden doors and matchless carvings in black stone and wood make this a true architectural masterpiece. Kartika Deepotsava, Ekaha Bhajanotsava and Pratishta Vardhanthi are celebrated here.</p></div></article>
+    <article><div class="slot"><img loading="lazy" decoding="async" src="images/hanuman-silver.jpg" alt="Sri Hanuman Temple"></div><div class="t"><h3>Sri Hanuman Temple</h3><p>A history of more than nine centuries. The idol is said to be a gift of the Vijayanagara rulers, and devotees of all communities offer tender coconuts, about 5,000 a day, for wishes fulfilled.</p></div></article>
   </div>
 </div></section>
 
@@ -314,18 +325,18 @@ footer small{display:block;margin-top:30px;opacity:.6}
   <div class="eyebrow">Offer Seva</div><h2>Seva Rates</h2>
   <p class="lead">Seva offerings at both temples. Amounts are in rupees. To book a seva, please contact the temple office.</p>
   <div class="rates"><div class="rc"><h3>Sri Venkataramana Temple</h3><table><tr><td>Deepalankara Seva</td><td>₹5,000</td></tr><tr><td>Ranga pooja</td><td>₹1,000</td></tr><tr><td>Hoovina pooja</td><td>₹500</td></tr><tr><td>Panaka Pooja</td><td>₹500</td></tr><tr><td>One day Seva</td><td>₹200</td></tr><tr><td>Vishesha pooja</td><td>₹200</td></tr><tr><td>Ellu Panchakajjaya</td><td>₹200</td></tr><tr><td>Ksheera Payasa</td><td>₹200</td></tr><tr><td>Pavamana Abhisheka</td><td>₹150</td></tr><tr><td>Vahana Pooja</td><td>₹100</td></tr><tr><td>Vishnu Sahasranama</td><td>₹75</td></tr><tr><td>Shree Venkatesha Astothara Shatanama</td><td>₹75</td></tr><tr><td>Shree Krishna Astothara Shatanama</td><td>₹75</td></tr><tr><td>Gangabhisheka</td><td>₹25</td></tr><tr><td>Purusha Suktha Abhisheka</td><td>₹25</td></tr><tr><td>Shree Suktha Abhisheka</td><td>₹25</td></tr></table></div><div class="rc"><h3>Sri Hanuman Temple</h3><table><tr><td>Ranga pooja</td><td>₹1,000</td></tr><tr><td>Hoovina pooja</td><td>₹500</td></tr><tr><td>Panaka Pooja</td><td>₹500</td></tr><tr><td>One day Seva</td><td>₹200</td></tr><tr><td>Vishesha pooja</td><td>₹200</td></tr><tr><td>Ellu Panchakajjaya</td><td>₹200</td></tr><tr><td>Ksheera Payasa</td><td>₹200</td></tr><tr><td>Pavamana Abhisheka</td><td>₹150</td></tr><tr><td>Vahana Pooja</td><td>₹100</td></tr><tr><td>Shree Vayusthuthi</td><td>₹75</td></tr><tr><td>Panchamrutha Abhisheka</td><td>₹75</td></tr><tr><td>Shree Ramaraksha Sthotra</td><td>₹75</td></tr><tr><td>Shree Hanumantha Sahasranama</td><td>₹25</td></tr><tr><td>Shree Hanumatha Ashtothara Shatanama</td><td>₹25</td></tr><tr><td>Shree Rama Ashtothara Shatanama</td><td>₹25</td></tr><tr><td>Shree Seetha Ashtothara Shatanama</td><td>₹25</td></tr><tr><td>Manyu Suktha Abhisheka</td><td>₹25</td></tr><tr><td>Purusha Suktha Abhisheka</td><td>₹25</td></tr></table></div></div>
-  <div class="don"><img src="images/upi-qr.png" alt="UPI QR code for donations to Venkataramana Temple" loading="lazy"><div><div class="eyebrow">Donate</div><h3>Give by UPI</h3><p>Scan the QR code with any UPI app, such as BHIM, Google Pay, PhonePe or Paytm, to make an offering to the temple.</p></div></div>
+  <div class="don"><img decoding="async" src="images/upi-qr.png" alt="UPI QR code for donations to Venkataramana Temple" loading="lazy"><div><div class="eyebrow">Donate</div><h3>Give by UPI</h3><p>Scan the QR code with any UPI app, such as BHIM, Google Pay, PhonePe or Paytm, to make an offering to the temple.</p></div></div>
 </div></section>
 
 <section id="gallery"><div class="wrap" id="galx">
   <div class="eyebrow">Gallery</div><h2>Temple Photo Gallery</h2>
   <div class="chips"><button class="on" data-f="all">All</button><button data-f="v">Sri Venkataramana</button><button data-f="h">Sri Hanuman</button><button data-f="p">Parivara Shrines</button></div>
-  <div class="mas"><figure data-g="v"><img src="images/entrance.jpg" alt="The sanctum" loading="lazy"><figcaption>The sanctum</figcaption></figure><figure data-g="vh"><img src="images/both-shrines.jpg" alt="Sri Venkataramana and Sri Hanuman" loading="lazy"><figcaption>Sri Venkataramana and Sri Hanuman</figcaption></figure><figure data-g="v"><img src="images/utsava-1.jpg" alt="Deity Sri Venkataramana in floral alankara" loading="lazy"><figcaption>Deity Sri Venkataramana in floral alankara</figcaption></figure><figure data-g="v"><img src="images/aarti.jpg" alt="Deepa aarti" loading="lazy"><figcaption>Deepa aarti</figcaption></figure><figure data-g="v"><img src="images/sanctum-alankara.jpg" alt="Floral alankara of the sanctum" loading="lazy"><figcaption>Floral alankara of the sanctum</figcaption></figure><figure data-g="v"><img src="images/silver-sanctum.jpg" alt="Silver work in the sanctum" loading="lazy"><figcaption>Silver work in the sanctum</figcaption></figure><figure data-g="v"><img src="images/sanctum-tall.jpg" alt="The silver-framed sanctum" loading="lazy"><figcaption>The silver-framed sanctum</figcaption></figure><figure data-g="v"><img src="images/round-alankara.jpg" alt="Floral alankara" loading="lazy"><figcaption>Floral alankara</figcaption></figure><figure data-g="v"><img src="images/copper-murtis.jpg" alt="Utsava murtis with jasmine and tulasi" loading="lazy"><figcaption>Utsava murtis with jasmine and tulasi</figcaption></figure><figure data-g="v"><img src="images/poster.jpg" alt="Mooduvenupura Sri Venkataramana Devasthana" loading="lazy"><figcaption>Mooduvenupura Sri Venkataramana Devasthana</figcaption></figure><figure data-g="h"><img src="images/hanuman-arch.jpg" alt="Sri Hanuman Devaru, Moodbidri" loading="lazy"><figcaption>Sri Hanuman Devaru, Moodbidri</figcaption></figure><figure data-g="h"><img src="images/hanuman-relief.jpg" alt="Sri Hanuman" loading="lazy"><figcaption>Sri Hanuman</figcaption></figure></div>
-  <div class="par" data-g="p"><h3>Parivara Shrines</h3><div class="pg"><figure data-g="p"><img src="images/parivara-1.jpg" alt="Sri Hanuman" loading="lazy"><figcaption>Sri Hanuman</figcaption></figure><figure data-g="p"><img src="images/parivara-2.jpg" alt="Sri Ganesha" loading="lazy"><figcaption>Sri Ganesha</figcaption></figure><figure data-g="p"><img src="images/parivara-3.jpg" alt="Sri Lakshmi" loading="lazy"><figcaption>Sri Lakshmi</figcaption></figure><figure data-g="p"><img src="images/parivara-4.jpg" alt="Sri Garuda" loading="lazy"><figcaption>Sri Garuda</figcaption></figure></div></div>
+  <div class="mas"><figure data-g="v"><img decoding="async" src="images/entrance.jpg" alt="The sanctum" loading="lazy"><figcaption>The sanctum</figcaption></figure><figure data-g="vh"><img decoding="async" src="images/both-shrines.jpg" alt="Sri Venkataramana and Sri Hanuman" loading="lazy"><figcaption>Sri Venkataramana and Sri Hanuman</figcaption></figure><figure data-g="v"><img decoding="async" src="images/utsava-1.jpg" alt="Deity Sri Venkataramana in floral alankara" loading="lazy"><figcaption>Deity Sri Venkataramana in floral alankara</figcaption></figure><figure data-g="v"><img decoding="async" src="images/aarti.jpg" alt="Deepa aarti" loading="lazy"><figcaption>Deepa aarti</figcaption></figure><figure data-g="v"><img decoding="async" src="images/sanctum-alankara.jpg" alt="Floral alankara of the sanctum" loading="lazy"><figcaption>Floral alankara of the sanctum</figcaption></figure><figure data-g="v"><img decoding="async" src="images/silver-sanctum.jpg" alt="Silver work in the sanctum" loading="lazy"><figcaption>Silver work in the sanctum</figcaption></figure><figure data-g="v"><img decoding="async" src="images/sanctum-tall.jpg" alt="The silver-framed sanctum" loading="lazy"><figcaption>The silver-framed sanctum</figcaption></figure><figure data-g="v"><img decoding="async" src="images/round-alankara.jpg" alt="Floral alankara" loading="lazy"><figcaption>Floral alankara</figcaption></figure><figure data-g="v"><img decoding="async" src="images/copper-murtis.jpg" alt="Utsava murtis with jasmine and tulasi" loading="lazy"><figcaption>Utsava murtis with jasmine and tulasi</figcaption></figure><figure data-g="v"><img decoding="async" src="images/poster.jpg" alt="Mooduvenupura Sri Venkataramana Devasthana" loading="lazy"><figcaption>Mooduvenupura Sri Venkataramana Devasthana</figcaption></figure><figure data-g="h"><img decoding="async" src="images/hanuman-arch.jpg" alt="Sri Hanuman Devaru, Moodbidri" loading="lazy"><figcaption>Sri Hanuman Devaru, Moodbidri</figcaption></figure><figure data-g="h"><img decoding="async" src="images/hanuman-relief.jpg" alt="Sri Hanuman" loading="lazy"><figcaption>Sri Hanuman</figcaption></figure></div>
+  <div class="par" data-g="p"><h3>Parivara Shrines</h3><div class="pg"><figure data-g="p"><img decoding="async" src="images/parivara-1.jpg" alt="Sri Hanuman" loading="lazy"><figcaption>Sri Hanuman</figcaption></figure><figure data-g="p"><img decoding="async" src="images/parivara-2.jpg" alt="Sri Ganesha" loading="lazy"><figcaption>Sri Ganesha</figcaption></figure><figure data-g="p"><img decoding="async" src="images/parivara-3.jpg" alt="Sri Lakshmi" loading="lazy"><figcaption>Sri Lakshmi</figcaption></figure><figure data-g="p"><img decoding="async" src="images/parivara-4.jpg" alt="Sri Garuda" loading="lazy"><figcaption>Sri Garuda</figcaption></figure></div></div>
   <h2 style="margin-top:56px">Festivals in Motion</h2>
   <div class="slot vid"><video controls muted loop playsinline preload="none"><source src="videos/festival.mp4" type="video/mp4"></video></div>
 </div></section>
-<div id="lb"><img alt=""></div>
+<div id="lb"><img loading="lazy" decoding="async" alt=""></div>
 
 <section class="alt"><div class="wrap">
   <div class="eyebrow">Council of Management</div><h2>Administration</h2>
