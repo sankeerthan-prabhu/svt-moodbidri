@@ -1,1337 +1,390 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <title>Sri Venkataramana Temple · Moodbidri</title>
+<meta name="claude:search" content="Website for Sri Venkataramana Temple and Sri Hanuman Temple in Moodbidri, Karnataka. Visitors read the temple history, festivals, seva appeal, gallery and visiting details. Warm maroon, saffron and gold look with a full-screen video hero; a temple homepage template.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Sri Venkataramana Temple and Sri Hanuman Temple, Moodbidri, Karnataka. Temple history, festivals, seva, gallery and visiting details.">
-
-<link rel="icon" href="favicon.ico">
-<link rel="icon" type="image/png" sizes="192x192" href="hanuman-arch.jpg">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fbf5ea">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
 <style>
-:root {
-  --bg:#fbf5ea;
-  --card:#fff;
-  --ink:#2a1410;
-  --mute:#6f5a52;
-  --maroon:#4a0f12;
-  --saffron:#e8871e;
-  --gold:#c9a24b;
-  --line:#e8dcc4;
-  --serif:'Cormorant Garamond',Georgia,serif;
-  --sans:'Inter',system-ui,sans-serif;
-  box-sizing:border-box;
-}
+:root{color-scheme:light;--bg:#fbf5ea;--card:#fff;--ink:#2a1410;--mute:#6f5a52;--maroon:#4a0f12;--saffron:#e8871e;--gold:#c9a24b;--line:#e8dcc4;
+--serif:'Cormorant Garamond',Georgia,serif;--sans:'Inter',system-ui,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+html,body{background-color:#fbf5ea!important;color-scheme:light}
+body{margin:0;background:#fbf5ea!important;color:var(--ink);font:16px/1.65 var(--sans);-webkit-text-size-adjust:100%;}
+h1,h2,h3{font-family:var(--serif);line-height:1.1;margin:0}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:80px 0}
+.eyebrow{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--saffron);font-weight:600}
+h2{font-size:clamp(32px,5vw,50px);margin:8px 0 14px}
+.lead{color:var(--mute);max-width:640px}
+header{position:fixed;top:0;left:0;right:0;z-index:20;padding:calc(12px + env(safe-area-inset-top,0px)) 20px 12px;display:flex;justify-content:space-between;align-items:center;background:linear-gradient(#2a0709cc,#2a070900);color:#fff}
+header b{font:600 20px var(--serif);letter-spacing:.02em}
+header .brand-link{color:inherit;text-decoration:none}
+header .brand-link:hover{color:var(--gold)}
+nav{display:flex;gap:22px;font-size:14px}
+nav a{text-decoration:none;opacity:.9}
+nav a:hover{color:var(--gold)}
+.btn{display:inline-block;padding:13px 26px;border-radius:99px;background:var(--saffron);color:#fff;text-decoration:none;font-weight:600;font-size:15px;border:1.5px solid var(--saffron)}
+.btn.ghost{background:transparent;border-color:#ffffffaa}
 
-@media(prefers-color-scheme:dark) {
-  :root:not([data-theme="light"]) {
-    --bg:#1a0c0b;
-    --card:#26120f;
-    --ink:#f3e9d8;
-    --mute:#bda99a;
-    --line:#3d231d;
-  }
-}
+/* ---------- HERO (text sits low and smaller so the deity stays visible) ---------- */
 
-:root[data-theme="dark"] {
-  --bg:#1a0c0b;
-  --card:#26120f;
-  --ink:#f3e9d8;
-  --mute:#bda99a;
-  --line:#3d231d;
-}
-
-* {box-sizing:border-box}
-
-html {
-  scroll-behavior:smooth;
-  scroll-padding-top:80px;
-}
-
-body {
-  margin:0;
-  background:var(--bg);
-  color:var(--ink);
-  font:16px/1.65 var(--sans);
-}
-
-h1,h2,h3 {
-  font-family:var(--serif);
-  line-height:1.1;
-  margin:0;
-}
-
-a {color:inherit}
-
-.wrap {
-  max-width:1120px;
-  margin:0 auto;
-  padding:0 20px;
-}
-
-section {padding:80px 0}
-
-.eyebrow {
-  font-size:12px;
-  letter-spacing:.2em;
-  text-transform:uppercase;
-  color:var(--saffron);
-  font-weight:600;
-}
-
-h2 {
-  font-size:clamp(32px,5vw,50px);
-  margin:8px 0 14px;
-}
-
-.lead {
-  color:var(--mute);
-  max-width:640px;
-}
-
-header {
-  position:fixed;
-  top:0;
-  left:0;
-  right:0;
-  z-index:20;
-  padding:calc(12px + env(safe-area-inset-top,0px)) 20px 12px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  background:linear-gradient(#2a0709cc,#2a070900);
-  color:#fff;
-}
-
-header b {
-  font:600 20px var(--serif);
-  letter-spacing:.02em;
-}
-
-header .brand-link {
-  color:inherit;
-  text-decoration:none;
-}
-
-header .brand-link:hover {color:var(--gold)}
-
-nav {
-  display:flex;
-  gap:22px;
-  font-size:14px;
-}
-
-nav a {
-  text-decoration:none;
-  opacity:.9;
-}
-
-nav a:hover {color:var(--gold)}
-
-.btn {
-  display:inline-block;
-  padding:13px 26px;
-  border-radius:99px;
-  background:var(--saffron);
-  color:#fff;
-  text-decoration:none;
-  font-weight:600;
-  font-size:15px;
-  border:1.5px solid var(--saffron);
-}
-
-.btn.ghost {
-  background:transparent;
-  border-color:#ffffffaa;
-}
-
-/* LOADER */
-
-#loader {
-  position:fixed;
-  inset:0;
-  z-index:100;
-  background:var(--maroon);
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  gap:18px;
-  color:#f3dfae;
-  font:600 22px var(--serif);
-  text-align:center;
-  padding:20px;
-  transition:opacity .5s,visibility .5s;
-}
-
-#loader img {
-  width:96px;
-  height:96px;
-  border-radius:50%;
-  object-fit:cover;
-  border:2px solid var(--gold);
-  animation:pulse 1.4s ease-in-out infinite;
-}
-
-#loader.done {
-  opacity:0;
-  visibility:hidden;
-  pointer-events:none;
-}
-
-@keyframes pulse {
-  50% {transform:scale(1.1);opacity:.75}
-}
-
-/* HERO */
-
-.hero {
+/* ---------- HERO (text positioned above deity) ---------- */
+.hero{
   position:relative;
   height:100vh;
   min-height:560px;
-  overflow:hidden;
+  display:flex;
+  align-items:flex-start;
+  justify-content:center;
   text-align:center;
   color:#fff;
+  overflow:hidden;
   background:radial-gradient(circle at 50% 30%,#8a2a14,#3a0a0c 70%);
 }
 
-.hero video {
+.hero video{
   position:absolute;
   inset:0;
   width:100%;
   height:100%;
   object-fit:cover;
-  z-index:0;
 }
 
-.hero::after {
+.hero::after{
   content:"";
   position:absolute;
   inset:0;
-  z-index:1;
-  pointer-events:none;
   background:linear-gradient(#1a0505cc,#1a050500 45%,#1a050555);
 }
 
-.hero .eyebrow {color:#fff}
-.hero .hero-kicker {color:var(--saffron)!important}
+.hero .in{
+  position:relative;
+  z-index:2;
+  padding:clamp(110px,15vh,160px) 20px 0;
+  max-width:760px;
+  margin:0 auto;
+}
 
-.hero h1 {
+.hero .eyebrow{color:#fff;}
+.hero .hero-kicker{color:var(--saffron);}
+
+.hero h1,.hero h2{
   font-size:clamp(30px,4.4vw,54px);
   margin:8px 0 6px;
   text-shadow:0 2px 16px #000a;
 }
 
-.hero-location {
+.hero p{
+  font-size:clamp(14px,1.3vw,17px);
+  opacity:.95;
+  margin:0 0 18px;
+  text-shadow:0 1px 8px #000b;
+}
+.hero-location{
   margin-top:12px;
-  color:var(--saffron)!important;
+  color:var(--saffron);
   text-shadow:0 1px 8px #000b;
 }
 
-.hero .in {
-  position:absolute;
-  top:12%;
-  left:50%;
-  transform:translateX(-50%);
-  width:min(100%,800px);
-  padding:0 20px;
-  z-index:3;
-}
-
-.hero-bottom {
-  position:absolute;
-  left:0;
-  right:0;
-  bottom:45px;
+.hero .btns{
   display:flex;
-  justify-content:center;
-  padding:0 16px;
-  z-index:5;
-}
-
-.hero-bottom .btns {
-  display:flex;
-  justify-content:center;
   gap:12px;
+  justify-content:center;
   flex-wrap:wrap;
 }
 
-.hero .btn {
+.hero .btn{
   padding:11px 22px;
   font-size:14px;
 }
+/* ------------------------------------------------------ */
 
-/* TICKER */
+/* ------------------------------------------------------------------------------- */
 
-.tick {
-  background:var(--maroon);
-  color:#f3dfae;
-  overflow:hidden;
-  white-space:nowrap;
-  padding:14px 0;
-  font:600 18px var(--serif);
-  letter-spacing:.04em;
+.tick{background:var(--maroon);color:#f3dfae;overflow:hidden;white-space:nowrap;padding:14px 0;font:600 18px var(--serif);letter-spacing:.04em}
+.tick div{display:inline-block;animation:m 38s linear infinite}
+.tick span{margin:0 28px}.tick span::before{content:"✦";color:var(--saffron);margin-right:28px}
+@keyframes m{to{transform:translateX(-50%)}}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:36px;position:relative;z-index:3}
+.info div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 10px 30px #0000001a}
+.info small{color:var(--saffron);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:11px}
+.info p{margin:6px 0 0;font-weight:500}
+.tbc{color:var(--mute);font-style:italic;font-weight:400}
+.slot{position:relative;overflow:hidden;border-radius:18px;background:linear-gradient(135deg,#6b1d14,#c9792a);min-height:240px;display:flex;align-items:flex-end}
+.slot .hint{position:absolute;left:14px;bottom:12px;color:#ffe9c4;font-size:12px;opacity:.85}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.pts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.pts div{border-top:2px solid var(--gold);padding-top:10px}
+.pts b{font:700 22px var(--serif);display:block}
+.pts span{color:var(--mute);font-size:14px;display:block}
+.alt{background:var(--card);border-block:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin-top:34px}
+.cards article{background:var(--bg);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.cards article .slot{border-radius:0;min-height:230px}
+.cards article div.t{padding:22px}
+.cards h3{font-size:30px;margin-bottom:8px}
+.cards p{color:var(--mute);margin:0;font-size:15px}
+.fest{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:30px}
+.fest div{padding:22px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.fest h3{font-size:24px;color:var(--saffron)}
+.fest p{margin:6px 0 0;font-size:14px;color:var(--mute)}
+.seva{background:linear-gradient(135deg,#4a0f12,#7a2412);color:#fbeed2;border-radius:26px;padding:48px;display:grid;grid-template-columns:1fr;text-align:center;justify-items:center;gap:20px}
+.seva p{opacity:.9;max-width:760px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.gal .slot{min-height:220px}.gal .slot:first-child{grid-column:span 2;grid-row:span 2;min-height:454px}
+.vid{aspect-ratio:16/9;min-height:0}
+.vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:28px}
+.team div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.team small{color:var(--saffron);font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+.team b{display:block;font:600 20px var(--serif)}
+footer{background:var(--maroon);color:#e8d5b0;padding:50px 0 30px}
+footer .g{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+footer h3{font-size:24px;color:#fff;margin-bottom:8px}
+footer a{display:block;text-decoration:none;opacity:.9;margin:4px 0}
+footer small{display:block;margin-top:30px;opacity:.6}
+@media(max-width:760px){nav{display:none}.split,.seva,footer .g{grid-template-columns:1fr}.seva{padding:30px}.gal{grid-template-columns:1fr 1fr}.gal .slot:first-child{grid-column:span 2;grid-row:auto;min-height:240px}section{padding:56px 0}}
+.slides{position:absolute;inset:0}.slides i{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;animation:fd 30s infinite}
+@keyframes fd{0%{opacity:0;transform:scale(1.04)}5%{opacity:1}22%{opacity:1}28%{opacity:0;transform:scale(1.14)}100%{opacity:0}}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}.chips button{font:500 14px var(--sans);padding:9px 18px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chips button.on{background:var(--saffron);border-color:var(--saffron);color:#fff}
+.mas{columns:3 250px;column-gap:14px}.mas figure{margin:0 0 14px;break-inside:avoid;position:relative;border-radius:14px;overflow:hidden;cursor:zoom-in;background:#2a1410}
+.mas img{display:block;width:100%;height:auto}.mas figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;font-size:13px;color:#fff;background:linear-gradient(#0000,#000b)}
+#lb{position:fixed;inset:0;z-index:50;background:#000e;display:none;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}#lb.on{display:flex}#lb img{max-width:100%;max-height:100%;border-radius:8px}
+@media(max-width:760px){.mas{columns:2 150px}}
+.mas figcaption,.pg figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;font-size:13px;color:#fff;background:linear-gradient(#0000,#000b)}
+.par{margin-top:44px}.par h3{font-size:32px;margin-bottom:16px}.pg{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.pg figure{margin:0;position:relative;border-radius:14px;overflow:hidden;aspect-ratio:3/4;cursor:zoom-in;background:#2a1410}.pg img{width:100%;height:100%;object-fit:cover;display:block}
+.vc{display:grid;gap:14px}.vc div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px}.vc small{color:var(--saffron);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:11px}.vc p{margin:4px 0 0;font-weight:500}
+@media(max-width:760px){.pg{grid-template-columns:1fr 1fr}}
+.rates{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:30px;align-items:start}
+.rc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}.rc h3{font-size:28px;color:var(--saffron);margin-bottom:10px}
+.rc table{width:100%;border-collapse:collapse;font-size:15px}.rc td{padding:9px 0;border-bottom:1px solid var(--line)}.rc td:last-child{text-align:right;font-weight:600;white-space:nowrap;padding-left:12px}.rc tr:last-child td{border:0}
+.don{margin-top:24px;display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;background:linear-gradient(135deg,#4a0f12,#7a2412);color:#fbeed2;border-radius:26px;padding:30px}
+.don img{width:280px;max-width:100%;border-radius:16px;display:block}.don h3{font-size:36px;color:#fff;margin:6px 0 8px}.don p{margin:0;opacity:.9;max-width:480px}
+@media(max-width:760px){.rates,.don{grid-template-columns:1fr}.don{padding:22px}.don img{margin:0 auto}}
+
+
+/* HERO TEXT AND BUTTON POSITIONING */
+.hero .in {
+    position: absolute;
+    top: 12%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(100%, 800px);
+    padding: 0 20px;
+    z-index: 3;
 }
 
-.tick div {
-  display:inline-block;
-  animation:m 38s linear infinite;
+.hero-bottom {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 45px;
+    display: flex;
+    justify-content: center;
+    padding: 0 16px;
+    z-index: 5;
 }
 
-.tick span {margin:0 28px}
-
-.tick span::before {
-  content:"✦";
-  color:var(--saffron);
-  margin-right:28px;
+.hero-bottom .btns {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
 }
 
-@keyframes m {
-  to {transform:translateX(-50%)}
+/* MOBILE LAYOUT ONLY - DESKTOP IS UNCHANGED */
+@media (max-width: 760px) {
+    .hero {
+        height: 100svh;
+        min-height: 650px;
+    }
+
+    .hero .in {
+        top: 12%;
+        padding: 0 18px;
+    }
+
+    .hero .eyebrow {
+        font-size: 10px;
+        letter-spacing: .16em;
+    }
+
+    .hero h1 {
+        font-size: clamp(32px, 8vw, 42px);
+        line-height: 1.08;
+    }
+
+    .hero p {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .hero-bottom {
+        bottom: 110px;
+    }
+
+    .hero-bottom .btns {
+        flex-direction: row;
+        gap: 10px;
+    }
+
+    .hero-bottom .btn {
+        padding: 11px 16px;
+        font-size: 13px;
+        white-space: nowrap;
+    }
 }
 
-/* GENERAL */
-
-.info {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
-  gap:16px;
-  margin-top:36px;
-  position:relative;
-  z-index:3;
-}
-
-.info div {
-  background:var(--card);
-  border:1px solid var(--line);
-  border-radius:18px;
-  padding:22px;
-  box-shadow:0 10px 30px #0000001a;
-}
-
-.info small {
-  color:var(--saffron);
-  font-weight:600;
-  letter-spacing:.12em;
-  text-transform:uppercase;
-  font-size:11px;
-}
-
-.info p {
-  margin:6px 0 0;
-  font-weight:500;
-}
-
-.tbc {
-  color:var(--mute);
-  font-style:italic;
-  font-weight:400;
-}
-
-.slot {
-  position:relative;
-  overflow:hidden;
-  border-radius:18px;
-  background:linear-gradient(135deg,#6b1d14,#c9792a);
-  min-height:240px;
-  display:flex;
-  align-items:flex-end;
-}
-
-.slot img {
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  object-fit:cover;
-}
-
-.split {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:48px;
-  align-items:center;
-}
-
-.pts {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:14px;
-  margin-top:26px;
-}
-
-.pts div {
-  border-top:2px solid var(--gold);
-  padding-top:10px;
-}
-
-.pts b {
-  font:700 22px var(--serif);
-  display:block;
-}
-
-.pts span {
-  color:var(--mute);
-  font-size:14px;
-  display:block;
-}
-
-.alt {
-  background:var(--card);
-  border-block:1px solid var(--line);
-}
-
-/* TEMPLE CARDS */
-
-.cards {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
-  gap:24px;
-  margin-top:34px;
-}
-
-.cards article {
-  background:var(--bg);
-  border:1px solid var(--line);
-  border-radius:20px;
-  overflow:hidden;
-}
-
-.cards article .slot {
-  border-radius:0;
-  min-height:230px;
-}
-
-.cards article div.t {padding:22px}
-
-.cards h3 {
-  font-size:30px;
-  margin-bottom:8px;
-}
-
-.cards p {
-  color:var(--mute);
-  margin:0;
-  font-size:15px;
-}
-
-/* FESTIVALS */
-
-.fest {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:16px;
-  margin-top:30px;
-}
-
-.fest div {
-  padding:22px;
-  border-radius:16px;
-  background:var(--card);
-  border:1px solid var(--line);
-}
-
-.fest h3 {
-  font-size:24px;
-  color:var(--saffron);
-}
-
-.fest p {
-  margin:6px 0 0;
-  font-size:14px;
-  color:var(--mute);
-}
-
-/* SEVA */
-
-.seva {
-  background:linear-gradient(135deg,#4a0f12,#7a2412);
-  color:#fbeed2;
-  border-radius:26px;
-  padding:48px;
-  display:grid;
-  grid-template-columns:1fr;
-  text-align:center;
-  justify-items:center;
-  gap:20px;
-}
-
-.seva p {
-  opacity:.9;
-  max-width:760px;
-}
-
-/* RATES */
-
-.rates {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:24px;
-  margin-top:30px;
-  align-items:start;
-}
-
-.rc {
-  background:var(--card);
-  border:1px solid var(--line);
-  border-radius:20px;
-  padding:26px;
-}
-
-.rc h3 {
-  font-size:28px;
-  color:var(--saffron);
-  margin-bottom:10px;
-}
-
-.rc table {
-  width:100%;
-  border-collapse:collapse;
-  font-size:15px;
-}
-
-.rc td {
-  padding:9px 0;
-  border-bottom:1px solid var(--line);
-}
-
-.rc td:last-child {
-  text-align:right;
-  font-weight:600;
-  white-space:nowrap;
-  padding-left:12px;
-}
-
-.rc tr:last-child td {border:0}
-
-/* DONATION */
-
-.don {
-  margin-top:24px;
-  display:grid;
-  grid-template-columns:auto 1fr;
-  gap:30px;
-  align-items:center;
-  background:linear-gradient(135deg,#4a0f12,#7a2412);
-  color:#fbeed2;
-  border-radius:26px;
-  padding:30px;
-}
-
-.don img {
-  width:280px;
-  max-width:100%;
-  border-radius:16px;
-  display:block;
-}
-
-.don h3 {
-  font-size:36px;
-  color:#fff;
-  margin:6px 0 8px;
-}
-
-.don p {
-  margin:0;
-  opacity:.9;
-  max-width:480px;
-}
-
-/* GALLERY */
-
-.chips {
-  display:flex;
-  gap:10px;
-  flex-wrap:wrap;
-  margin:22px 0;
-}
-
-.chips button {
-  font:500 14px var(--sans);
-  padding:9px 18px;
-  border-radius:99px;
-  border:1.5px solid var(--line);
-  background:var(--card);
-  color:var(--ink);
-  cursor:pointer;
-}
-
-.chips button.on {
-  background:var(--saffron);
-  border-color:var(--saffron);
-  color:#fff;
-}
-
-.mas {
-  columns:3 250px;
-  column-gap:14px;
-}
-
-.mas figure {
-  margin:0 0 14px;
-  break-inside:avoid;
-  position:relative;
-  border-radius:14px;
-  overflow:hidden;
-  cursor:zoom-in;
-  background:#2a1410;
-}
-
-.mas img {
-  display:block;
-  width:100%;
-  height:auto;
-}
-
-.mas figcaption {
-  position:absolute;
-  left:0;
-  right:0;
-  bottom:0;
-  padding:26px 12px 10px;
-  font-size:13px;
-  color:#fff;
-  background:linear-gradient(#0000,#000b);
-}
-
-#lb {
-  position:fixed;
-  inset:0;
-  z-index:50;
-  background:#000e;
-  display:none;
-  align-items:center;
-  justify-content:center;
-  padding:20px;
-  cursor:zoom-out;
-}
-
-#lb.on {display:flex}
-
-#lb img {
-  max-width:100%;
-  max-height:100%;
-  border-radius:8px;
-}
-
-/* VISIT */
-
-.vc {
-  display:grid;
-  gap:14px;
-}
-
-.vc div {
-  background:var(--card);
-  border:1px solid var(--line);
-  border-radius:16px;
-  padding:18px 22px;
-}
-
-.vc small {
-  color:var(--saffron);
-  font-weight:600;
-  letter-spacing:.12em;
-  text-transform:uppercase;
-  font-size:11px;
-}
-
-.vc p {
-  margin:4px 0 0;
-  font-weight:500;
-}
-
-/* FOOTER */
-
-footer {
-  background:var(--maroon);
-  color:#e8d5b0;
-  padding:50px 0 30px;
-}
-
-footer .g {
-  display:grid;
-  grid-template-columns:1.4fr 1fr 1fr;
-  gap:30px;
-}
-
-footer h3 {
-  font-size:24px;
-  color:#fff;
-  margin-bottom:8px;
-}
-
-footer a {
-  display:block;
-  text-decoration:none;
-  opacity:.9;
-  margin:4px 0;
-}
-
-footer a:hover {color:var(--gold)}
-
-footer small {
-  display:block;
-  margin-top:30px;
-  opacity:.6;
-}
-
-@media(max-width:760px) {
-  nav {display:none}
-  .split,.seva,footer .g {grid-template-columns:1fr}
-  .seva {padding:30px}
-  section {padding:56px 0}
-  .mas {columns:2 150px}
-  .rates,.don {grid-template-columns:1fr}
-  .don {padding:22px}
-  .don img {margin:0 auto}
-  .hero {height:100svh;min-height:650px}
-  .hero .in {top:12%;padding:0 18px}
-  .hero .eyebrow {font-size:10px;letter-spacing:.16em}
-  .hero h1 {font-size:clamp(32px,8vw,42px);line-height:1.08}
-  .hero-bottom {bottom:110px}
-  .hero-bottom .btns {flex-direction:row;gap:10px}
-  .hero-bottom .btn {padding:11px 16px;font-size:13px;white-space:nowrap}
-}
 </style>
 </head>
-
 <body>
+<header><b><a class="brand-link" href="./" aria-label="Sri Venkataramana Temple home">Sri Venkataramana Temple</a></b><nav><a href="#about">About</a><a href="#temples">Temples</a><a href="#festivals">Festivals</a><a href="#seva">Seva</a><a href="#rates">Rates</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a></nav></header>
 
-<!-- LOADER -->
 
-<div id="loader">
-  <img src="hanuman-arch.jpg" alt="Temple">
-  <span>Sri Venkataramana Temple</span>
-</div>
-
-<!-- HEADER -->
-
-<header>
-  <b>
-    <a class="brand-link" href="./" aria-label="Sri Venkataramana Temple home">
-      Sri Venkataramana Temple
-    </a>
-  </b>
-
-  <nav>
-    <a href="#about">About</a>
-    <a href="#temples">Temples</a>
-    <a href="#festivals">Festivals</a>
-    <a href="#seva">Seva</a>
-    <a href="#rates">Rates</a>
-    <a href="#gallery">Gallery</a>
-    <a href="#visit">Visit</a>
-  </nav>
-</header>
-
-<!-- HERO -->
 
 <div class="hero">
-
-  <video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="images/utsava-2.jpg">
+  <video autoplay muted loop playsinline preload="metadata" poster="images/utsava-2.jpg">
     <source src="videos/hero.mp4" type="video/mp4">
   </video>
 
+  <!-- Heading and description at top -->
   <div class="in">
     <div class="eyebrow hero-kicker">Mooduvenupura</div>
-
     <h1>Sri Venkataramana Temple</h1>
-
-    <div class="eyebrow hero-location">
-      Moodbidri · Dakshina Kannada
-    </div>
+    <div class="eyebrow hero-location">Moodbidri · Dakshina Kannada</div>
   </div>
-
-  <div class="hero-bottom">
+<div class="hero-bottom">
     <div class="btns">
-      <a class="btn" href="#seva">Offer Seva</a>
-      <a class="btn ghost" href="#visit">Plan Your Visit</a>
+        <a class="btn" href="#seva">Offer Seva</a>
+        <a class="btn ghost" href="#visit">Plan Your Visit</a>
     </div>
-  </div>
-
-</div>
-
-<!-- TICKER -->
-
-<div class="tick">
-<div>
-  <span>Stone temple consecrated in 2011, Sahasra Kumbhabhisheka in 2012</span>
-  <span>75 years of Ekaha Bhajane in 2025</span>
-  <span>Lakshadeepotsava on Kartika Hunnime</span>
-  <span>Karnik Hanumantu, about 5,000 tender coconuts offered daily</span>
-  <span>Stone temple consecrated in 2011, Sahasra Kumbhabhisheka in 2012</span>
-  <span>75 years of Ekaha Bhajane in 2025</span>
-  <span>Lakshadeepotsava on Kartika Hunnime</span>
-  <span>Karnik Hanumantu, about 5,000 tender coconuts offered daily</span>
 </div>
 </div>
 
-<!-- TIMINGS -->
 
-<div class="wrap">
-<div class="info">
 
-  <div>
-    <small>Sri Venkataramana Temple</small>
-    <p>6:00 AM – 12:30 PM<br>6:00 PM – 7:30 PM</p>
-  </div>
+<div class="tick"><div>
+  <span>Stone temple consecrated in 2011, Sahasra Kumbhabhisheka in 2012</span><span>75 years of Ekaha Bhajane in 2025</span><span>Lakshadeepotsava on Kartika Hunnime</span><span>Karnik Hanumantu, about 5,000 tender coconuts offered daily</span>
+  <span>Stone temple consecrated in 2011, Sahasra Kumbhabhisheka in 2012</span><span>75 years of Ekaha Bhajane in 2025</span><span>Lakshadeepotsava on Kartika Hunnime</span><span>Karnik Hanumantu, about 5,000 tender coconuts offered daily</span>
+</div></div>
 
-  <div>
-    <small>Sri Hanuman Temple</small>
-    <p>7:00 AM – 2:30 PM<br>6:00 PM – 8:30 PM</p>
-  </div>
-
-  <div>
-    <small>Temple office</small>
-    <p>9:30 AM – 6:30 PM<br><span class="tbc">Varies on special occasions</span></p>
-  </div>
-
-  <div>
-    <small>Find us</small>
-    <p>
-      Aramane Bagilu Road, Moodbidri<br>
-      <a href="https://www.google.com/maps/search/?api=1&query=Shree+Venkataramana+Temple+Moodbidri" target="_blank" rel="noopener">Get directions →</a>
-    </p>
-  </div>
-
-</div>
-</div>
-
-<!-- ABOUT -->
-
-<section id="about">
-<div class="wrap split">
-
+<div class="wrap"><div class="info">
+  <div><small>Sri Venkataramana Temple</small><p>6:00 AM – 12:30 PM<br>6:00 PM – 7:30 PM</p></div>
+  <div><small>Sri Hanuman Temple</small><p>7:00 AM – 2:30 PM<br>6:00 PM – 8:30 PM</p></div>
+  <div><small>Temple office</small><p>9:30 AM – 6:30 PM<br><span class="tbc">varies on special occasions</span></p></div>
+  <div><small>Find us</small><p>Aramane Bagilu Road, Moodbidri<br><a href="https://www.google.com/maps/search/?api=1&query=Shree+Venkataramana+Temple+Moodbidri">Get directions →</a></p></div>
+</div></div>
+<section id="about"><div class="wrap split">
   <div>
     <div class="eyebrow">Moodbidri · Karnataka</div>
-
     <h2>An Abode of Devotion in Mooduvenupura</h2>
-
-    <p class="lead">
-      Managed by elected representatives of the G.S.B. Samaj, with elections every five years, the temple has been a centre of bhajans, discourses and community service for generations.
-    </p>
-
+    <p class="lead">Managed by elected representatives of the G.S.B. Samaj, with elections every five years, the temple has been a centre of bhajans, discourses and community service for generations.</p>
     <div class="pts">
-
-      <div>
-        <b>Principal Deity</b>
-        <span>Sri Venkataramana, with Utsava Moorthy Sri Gopala Krishna and the Parivara Devatas.</span>
-      </div>
-
-      <div>
-        <b>Shilamaya Temple</b>
-        <span>Punarpratishta on 10 June 2011 and Sahasra Kumbhabhisheka on 6 February 2012.</span>
-      </div>
-
-      <div>
-        <b>Krishna Shila & Wood</b>
-        <span>Nada Mantapa, Dashavatara, Jaya-Vijaya, Hanuman, Garuda and the Tulasi Katte.</span>
-      </div>
-
-      <div>
-        <b>Kashi Math Lineage</b>
-        <span>Renewed in 1936 by HH Srimad Sukrateendra Teertha Swamiji.</span>
-      </div>
-
+      <div><b>Principal Deity</b><span>Sri Venkataramana, with Utsava Moorthy Sri Gopala Krishna and the Parivara Devatas.</span></div>
+      <div><b>Shilamaya Temple</b><span>Punarpratishta on 10 June 2011 and Sahasra Kumbhabhisheka on 6 February 2012.</span></div>
+      <div><b>Krishna Shila &amp; Wood</b><span>Nada Mantapa, Dashavatara, Jaya-Vijaya, Hanuman, Garuda and the Tulasi Katte.</span></div>
+      <div><b>Kashi Math Lineage</b><span>Renewed in 1936 by HH Srimad Sukrateendra Teertha Swamiji.</span></div>
     </div>
   </div>
+  <div class="slot" style="min-height:460px"><img loading="lazy" decoding="async" src="images/utsava-2.jpg" alt="Utsava Moorthy of Sri Venkataramana in festival alankara"></div>
+</div></section>
 
-  <div class="slot" style="min-height:460px">
-    <img loading="lazy" src="images/utsava-2.jpg" alt="Utsava Moorthy of Sri Venkataramana in festival alankara">
-  </div>
-
-</div>
-</section>
-
-<!-- TEMPLES -->
-
-<section id="temples" class="alt">
-<div class="wrap">
-
-  <div class="eyebrow">Two Shrines, One Seva</div>
-  <h2>Our Temples</h2>
-
+<section id="temples" class="alt"><div class="wrap">
+  <div class="eyebrow">Two Shrines, One Seva</div><h2>Our Temples</h2>
   <div class="cards">
-
-    <article>
-      <div class="slot">
-        <img loading="lazy" src="images/gold-sanctum.jpg" alt="Sri Venkataramana Temple">
-      </div>
-
-      <div class="t">
-        <h3>Sri Venkataramana Temple</h3>
-        <p>
-          Copper roof, finely carved wooden doors and matchless carvings in black stone and wood make this a true architectural masterpiece. Kartika Deepotsava, Ekaha Bhajanotsava and Pratishta Vardhanthi are celebrated here.
-        </p>
-      </div>
-    </article>
-
-    <article>
-      <div class="slot">
-        <img loading="lazy" src="images/hanuman-silver.jpg" alt="Sri Hanuman Temple">
-      </div>
-
-      <div class="t">
-        <h3>Sri Hanuman Temple</h3>
-        <p>
-          A history of more than nine centuries. The idol is said to be a gift of the Vijayanagara rulers, and devotees of all communities offer tender coconuts, about 5,000 a day, for wishes fulfilled.
-        </p>
-      </div>
-    </article>
-
+    <article><div class="slot"><img loading="lazy" decoding="async" src="images/gold-sanctum.jpg" alt="Sri Venkataramana Temple"></div><div class="t"><h3>Sri Venkataramana Temple</h3><p>Copper roof, finely carved wooden doors and matchless carvings in black stone and wood make this a true architectural masterpiece. Kartika Deepotsava, Ekaha Bhajanotsava and Pratishta Vardhanthi are celebrated here.</p></div></article>
+    <article><div class="slot"><img loading="lazy" decoding="async" src="images/hanuman-silver.jpg" alt="Sri Hanuman Temple"></div><div class="t"><h3>Sri Hanuman Temple</h3><p>A history of more than nine centuries. The idol is said to be a gift of the Vijayanagara rulers, and devotees of all communities offer tender coconuts, about 5,000 a day, for wishes fulfilled.</p></div></article>
   </div>
-</div>
-</section>
+</div></section>
 
-<!-- FESTIVALS -->
-
-<section id="festivals">
-<div class="wrap">
-
-  <div class="eyebrow">Utsavas</div>
-  <h2>Festivals & Celebrations</h2>
-
-  <p class="lead">
-    Lakshadeepotsava (Dindu) is a five-day festival beginning on Uthana Dwadashi, Tulasi Pooja day, marking the end of Chaturmasa Vrata and the deity’s first public procession of the year.
-  </p>
-
+<section id="festivals"><div class="wrap">
+  <div class="eyebrow">Utsavas</div><h2>Festivals &amp; Celebrations</h2>
+  <p class="lead">Lakshadeepotsava (Dindu) is a five-day festival beginning on Uthana Dwadashi, Tulasi Pooja day, marking the end of Chaturmasa Vrata and the deity’s first public procession of the year.</p>
   <div class="fest">
-
-    <div>
-      <h3>Keredeepotsava</h3>
-      <p>Chaturdashi, the first of the three grand closing days.</p>
-    </div>
-
-    <div>
-      <h3>Lakshadeepotsava</h3>
-      <p>Kartika Hunnime, the full moon day of Kartika.</p>
-    </div>
-
-    <div>
-      <h3>Okali</h3>
-      <p>The festival of colour that closes the celebrations.</p>
-    </div>
-
-    <div>
-      <h3>Vasantha Pooja</h3>
-      <p>Observed in the month of Chaithra.</p>
-    </div>
-
-    <div>
-      <h3>Nagara Bhajane</h3>
-      <p>A cherished month-long tradition of bhajans.</p>
-    </div>
-
+    <div><h3>Keredeepotsava</h3><p>Chaturdashi, the first of the three grand closing days.</p></div>
+    <div><h3>Lakshadeepotsava</h3><p>Kartika Hunnime, the full moon day of Kartika.</p></div>
+    <div><h3>Okali</h3><p>The festival of colour that closes the celebrations.</p></div>
+    <div><h3>Vasantha Pooja</h3><p>Observed in the month of Chaithra.</p></div>
+    <div><h3>Nagara Bhajane</h3><p>A cherished month-long tradition of bhajans.</p></div>
   </div>
-</div>
-</section>
+</div></section>
 
-<!-- SEVA -->
-
-<section id="seva" class="alt">
-<div class="wrap">
-<div class="seva">
-
-  <div class="eyebrow">Divine Offering · 75 Years of Ekaha Bhajane</div>
-
-  <h2 style="color:#fff">A Golden Seva for Lord Gopalakrishna</h2>
-
-  <p>
-    To mark 75 years of continuous Ekaha Bhajane in 2025, the temple, with the support of the community, offers a pure gold peetha and prabhavali to Lord Gopalakrishna with Rukmini and Satyabhama. Gowda Saraswat families of Moodbidri and the surrounding hobli are invited to contribute by donation or gold. Please hand over your offering at the temple office and collect a receipt.
-  </p>
-
-  <a class="btn" href="tel:+919945992699">Call the Temple Office</a>
-
-</div>
-</div>
-</section>
-
-<!-- SEVA RATES -->
-
-<section id="rates">
-<div class="wrap">
-
-  <div class="eyebrow">Offer Seva</div>
-  <h2>Seva Rates</h2>
-
-  <p class="lead">
-    Seva offerings at both temples. Amounts are in rupees. To book a seva, please contact the temple office.
-  </p>
-
-  <div class="rates">
-
-    <div class="rc">
-      <h3>Sri Venkataramana Temple</h3>
-
-      <table>
-        <tr><td>Deepalankara Seva</td><td>₹5,000</td></tr>
-        <tr><td>Ranga pooja</td><td>₹1,000</td></tr>
-        <tr><td>Hoovina pooja</td><td>₹500</td></tr>
-        <tr><td>Panaka Pooja</td><td>₹500</td></tr>
-        <tr><td>One day Seva</td><td>₹200</td></tr>
-        <tr><td>Vishesha pooja</td><td>₹200</td></tr>
-        <tr><td>Ellu Panchakajjaya</td><td>₹200</td></tr>
-        <tr><td>Ksheera Payasa</td><td>₹200</td></tr>
-        <tr><td>Pavamana Abhisheka</td><td>₹150</td></tr>
-        <tr><td>Vahana Pooja</td><td>₹100</td></tr>
-        <tr><td>Vishnu Sahasranama</td><td>₹75</td></tr>
-        <tr><td>Shree Venkatesha Astothara Shatanama</td><td>₹75</td></tr>
-        <tr><td>Shree Krishna Astothara Shatanama</td><td>₹75</td></tr>
-        <tr><td>Gangabhisheka</td><td>₹25</td></tr>
-        <tr><td>Purusha Suktha Abhisheka</td><td>₹25</td></tr>
-        <tr><td>Shree Suktha Abhisheka</td><td>₹25</td></tr>
-      </table>
-    </div>
-
-    <div class="rc">
-      <h3>Sri Hanuman Temple</h3>
-
-      <table>
-        <tr><td>Ranga pooja</td><td>₹1,000</td></tr>
-        <tr><td>Hoovina pooja</td><td>₹500</td></tr>
-        <tr><td>Panaka Pooja</td><td>₹500</td></tr>
-        <tr><td>One day Seva</td><td>₹200</td></tr>
-        <tr><td>Vishesha pooja</td><td>₹200</td></tr>
-        <tr><td>Ellu Panchakajjaya</td><td>₹200</td></tr>
-        <tr><td>Ksheera Payasa</td><td>₹200</td></tr>
-        <tr><td>Pavamana Abhisheka</td><td>₹150</td></tr>
-        <tr><td>Vahana Pooja</td><td>₹100</td></tr>
-        <tr><td>Shree Vayusthuthi</td><td>₹75</td></tr>
-        <tr><td>Panchamrutha Abhisheka</td><td>₹75</td></tr>
-        <tr><td>Shree Ramaraksha Sthotra</td><td>₹75</td></tr>
-        <tr><td>Shree Hanumantha Sahasranama</td><td>₹25</td></tr>
-        <tr><td>Shree Hanumatha Ashtothara Shatanama</td><td>₹25</td></tr>
-        <tr><td>Shree Rama Ashtothara Shatanama</td><td>₹25</td></tr>
-        <tr><td>Shree Seetha Ashtothara Shatanama</td><td>₹25</td></tr>
-        <tr><td>Manyu Suktha Abhisheka</td><td>₹25</td></tr>
-        <tr><td>Purusha Suktha Abhisheka</td><td>₹25</td></tr>
-      </table>
-    </div>
-
+<section id="seva" class="alt"><div class="wrap"><div class="seva">
+  <div>
+    <div class="eyebrow">Divine Offering · 75 Years of Ekaha Bhajane</div>
+    <h2 style="color:#fff">A Golden Seva for Lord Gopalakrishna</h2>
+    <p>To mark 75 years of continuous Ekaha Bhajane in 2025, the temple, with the support of the community, offers a pure gold peetha and prabhavali to Lord Gopalakrishna with Rukmini and Satyabhama. Gowda Saraswat families of Moodbidri and the surrounding hobli are invited to contribute by donation or gold. Please hand over your offering at the temple office and collect a receipt.</p>
+    <a class="btn" href="tel:+919945992699">Call the Temple Office</a>
   </div>
+</div></div></section>
 
-  <!-- DONATION -->
+<section id="rates"><div class="wrap">
+  <div class="eyebrow">Offer Seva</div><h2>Seva Rates</h2>
+  <p class="lead">Seva offerings at both temples. Amounts are in rupees. To book a seva, please contact the temple office.</p>
+  <div class="rates"><div class="rc"><h3>Sri Venkataramana Temple</h3><table><tr><td>Deepalankara Seva</td><td>₹5,000</td></tr><tr><td>Ranga pooja</td><td>₹1,000</td></tr><tr><td>Hoovina pooja</td><td>₹500</td></tr><tr><td>Panaka Pooja</td><td>₹500</td></tr><tr><td>One day Seva</td><td>₹200</td></tr><tr><td>Vishesha pooja</td><td>₹200</td></tr><tr><td>Ellu Panchakajjaya</td><td>₹200</td></tr><tr><td>Ksheera Payasa</td><td>₹200</td></tr><tr><td>Pavamana Abhisheka</td><td>₹150</td></tr><tr><td>Vahana Pooja</td><td>₹100</td></tr><tr><td>Vishnu Sahasranama</td><td>₹75</td></tr><tr><td>Shree Venkatesha Astothara Shatanama</td><td>₹75</td></tr><tr><td>Shree Krishna Astothara Shatanama</td><td>₹75</td></tr><tr><td>Gangabhisheka</td><td>₹25</td></tr><tr><td>Purusha Suktha Abhisheka</td><td>₹25</td></tr><tr><td>Shree Suktha Abhisheka</td><td>₹25</td></tr></table></div><div class="rc"><h3>Sri Hanuman Temple</h3><table><tr><td>Ranga pooja</td><td>₹1,000</td></tr><tr><td>Hoovina pooja</td><td>₹500</td></tr><tr><td>Panaka Pooja</td><td>₹500</td></tr><tr><td>One day Seva</td><td>₹200</td></tr><tr><td>Vishesha pooja</td><td>₹200</td></tr><tr><td>Ellu Panchakajjaya</td><td>₹200</td></tr><tr><td>Ksheera Payasa</td><td>₹200</td></tr><tr><td>Pavamana Abhisheka</td><td>₹150</td></tr><tr><td>Vahana Pooja</td><td>₹100</td></tr><tr><td>Shree Vayusthuthi</td><td>₹75</td></tr><tr><td>Panchamrutha Abhisheka</td><td>₹75</td></tr><tr><td>Shree Ramaraksha Sthotra</td><td>₹75</td></tr><tr><td>Shree Hanumantha Sahasranama</td><td>₹25</td></tr><tr><td>Shree Hanumatha Ashtothara Shatanama</td><td>₹25</td></tr><tr><td>Shree Rama Ashtothara Shatanama</td><td>₹25</td></tr><tr><td>Shree Seetha Ashtothara Shatanama</td><td>₹25</td></tr><tr><td>Manyu Suktha Abhisheka</td><td>₹25</td></tr><tr><td>Purusha Suktha Abhisheka</td><td>₹25</td></tr></table></div></div>
+  <div class="don"><img decoding="async" src="images/upi-qr.png" alt="UPI QR code for donations to Venkataramana Temple" loading="lazy"><div><div class="eyebrow">Donate</div><h3>Give by UPI</h3><p>Scan the QR code with any UPI app, such as BHIM, Google Pay, PhonePe or Paytm, to make an offering to the temple.</p></div></div>
+</div></section>
 
-  <div class="don">
+<section id="gallery"><div class="wrap" id="galx">
+  <div class="eyebrow">Gallery</div><h2>Temple Photo Gallery</h2>
+  <div class="chips"><button class="on" data-f="all">All</button><button data-f="v">Sri Venkataramana</button><button data-f="h">Sri Hanuman</button><button data-f="p">Parivara Shrines</button></div>
+  <div class="mas"><figure data-g="v"><img decoding="async" src="images/entrance.jpg" alt="The sanctum" loading="lazy"><figcaption>The sanctum</figcaption></figure><figure data-g="vh"><img decoding="async" src="images/both-shrines.jpg" alt="Sri Venkataramana and Sri Hanuman" loading="lazy"><figcaption>Sri Venkataramana and Sri Hanuman</figcaption></figure><figure data-g="v"><img decoding="async" src="images/utsava-1.jpg" alt="Deity Sri Venkataramana in floral alankara" loading="lazy"><figcaption>Deity Sri Venkataramana in floral alankara</figcaption></figure><figure data-g="v"><img decoding="async" src="images/aarti.jpg" alt="Deepa aarti" loading="lazy"><figcaption>Deepa aarti</figcaption></figure><figure data-g="v"><img decoding="async" src="images/sanctum-alankara.jpg" alt="Floral alankara of the sanctum" loading="lazy"><figcaption>Floral alankara of the sanctum</figcaption></figure><figure data-g="v"><img decoding="async" src="images/silver-sanctum.jpg" alt="Silver work in the sanctum" loading="lazy"><figcaption>Silver work in the sanctum</figcaption></figure><figure data-g="v"><img decoding="async" src="images/sanctum-tall.jpg" alt="The silver-framed sanctum" loading="lazy"><figcaption>The silver-framed sanctum</figcaption></figure><figure data-g="v"><img decoding="async" src="images/round-alankara.jpg" alt="Floral alankara" loading="lazy"><figcaption>Floral alankara</figcaption></figure><figure data-g="v"><img decoding="async" src="images/copper-murtis.jpg" alt="Utsava murtis with jasmine and tulasi" loading="lazy"><figcaption>Utsava murtis with jasmine and tulasi</figcaption></figure><figure data-g="v"><img decoding="async" src="images/poster.jpg" alt="Mooduvenupura Sri Venkataramana Devasthana" loading="lazy"><figcaption>Mooduvenupura Sri Venkataramana Devasthana</figcaption></figure><figure data-g="h"><img decoding="async" src="images/hanuman-arch.jpg" alt="Sri Hanuman Devaru, Moodbidri" loading="lazy"><figcaption>Sri Hanuman Devaru, Moodbidri</figcaption></figure><figure data-g="h"><img decoding="async" src="images/hanuman-relief.jpg" alt="Falcon" title="Falcon" loading="lazy"><figcaption>Falcon</figcaption></figure></div>
+  <div class="par" data-g="p"><h3>Parivara Shrines</h3><div class="pg"><figure data-g="p"><img decoding="async" src="images/parivara-1.jpg" alt="Sri Hanuman" loading="lazy"><figcaption>Sri Hanuman</figcaption></figure><figure data-g="p"><img decoding="async" src="images/parivara-2.jpg" alt="Sri Ganesha" loading="lazy"><figcaption>Sri Ganesha</figcaption></figure><figure data-g="p"><img decoding="async" src="images/parivara-3.jpg" alt="Sri Lakshmi" loading="lazy"><figcaption>Sri Lakshmi</figcaption></figure><figure data-g="p"><img decoding="async" src="images/parivara-4.jpg" alt="Sri Garuda" loading="lazy"><figcaption>Sri Garuda</figcaption></figure></div></div>
+  <h2 style="margin-top:56px">Festivals in Motion</h2>
+  <div class="slot vid"><video controls muted loop playsinline preload="none"><source src="videos/festival.mp4" type="video/mp4"></video></div>
+</div></section>
+<div id="lb"><img loading="lazy" decoding="async" alt=""></div>
 
-    <img src="images/upi-qr.png" loading="lazy" alt="UPI QR code for temple donations">
+<section class="alt"><div class="wrap">
+  <div class="eyebrow">Council of Management</div><h2>Administration</h2>
+  <div class="team"><div><small>Administration Mukteshwar</small><b>G. Umesh Pai</b></div><div><small>Treasurer</small><b>M. Shivananda Prabhu</b></div><div><small>Advocate Member of Council</small><b>K. Manoj Shenoy</b></div><div><small>Advocate Member of Council</small><b>B. Raghavendra Kamath</b></div><div><small>Advocate Member of Council</small><b>M. Rajesh Mallya</b></div><div><small>Trustee</small><b>I. Raghavendra Prabhu</b></div><div><small>Trustee</small><b>K. Dayananda Pai</b></div><div><small>Trustee</small><b>K. Panduranga Pai</b></div><div><small>Trustee</small><b>Bhaskar Pai</b></div><div><small>Trustee</small><b>M. Ashok Mallya</b></div><div><small>Trustee</small><b>Shantaram Kudva</b></div><div><small>Trustee</small><b>T. Raghuveer Shenoy</b></div><div><small>Trustee</small><b>P. Ramnath Bhat</b></div><div><small>Trustee</small><b>M. Jnaneshwar Pai</b></div><div><small>Pradhan Archak</small><b>M. Harish Bhat</b></div></div>
+</div></section>
 
-    <div>
-      <div class="eyebrow">Support the Temple</div>
-      <h3>Make a Donation</h3>
-
-      <p>
-        Your generous contribution supports temple activities, daily poojas, festivals and community services. Scan the UPI QR code to make your offering.
-      </p>
-
-      <p style="margin-top:14px">
-        For donation receipts and details, please contact the temple office.
-      </p>
-
-      <a class="btn" href="tel:+919945992699" style="margin-top:20px">Contact Temple Office</a>
-    </div>
-
+<section id="visit"><div class="wrap split">
+  <div>
+    <div class="eyebrow">Visit</div><h2>How to Reach Us</h2>
+    <p class="lead">Shree Venkataramana Temple, Aramane Bagilu Road, Moodbidri, Karnataka 574227.</p>
+    <p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Shree+Venkataramana+Temple+Moodbidri">Open in Google Maps</a></p>
+    <p>📞 <a href="tel:+919945992699">99459 92699</a><br>✉️ <a href="mailto:svtshtmoodbidri@gmail.com">svtshtmoodbidri@gmail.com</a></p>
   </div>
+  <div class="vc"><div><small>Sri Venkataramana Temple</small><p>6:00 AM – 12:30 PM<br>6:00 PM – 7:30 PM</p></div><div><small>Sri Hanuman Temple</small><p>7:00 AM – 2:30 PM<br>6:00 PM – 8:30 PM</p></div><div><small>Temple office</small><p>9:30 AM – 6:30 PM</p></div></div>
+</div></section>
 
-</div>
-</section>
-
-<!-- GALLERY -->
-
-<section id="gallery" class="alt">
-<div class="wrap">
-
-  <div class="eyebrow">Divine Moments</div>
-  <h2>Temple Gallery</h2>
-
-  <p class="lead">
-    A glimpse of the temples, deities, celebrations and traditions of Mooduvenupura.
-  </p>
-
-  <div class="chips">
-    <button class="on" data-filter="all">All</button>
-    <button data-filter="venkataramana">Venkataramana</button>
-    <button data-filter="hanuman">Hanuman</button>
-    <button data-filter="festivals">Festivals</button>
-  </div>
-
-  <div class="mas">
-
-    <figure data-category="venkataramana">
-      <img src="images/utsava-2.jpg" loading="lazy" alt="Sri Venkataramana Utsava">
-      <figcaption>Sri Venkataramana Utsava</figcaption>
-    </figure>
-
-    <figure data-category="venkataramana">
-      <img src="images/gold-sanctum.jpg" loading="lazy" alt="Sri Venkataramana Sanctum">
-      <figcaption>Temple Sanctum</figcaption>
-    </figure>
-
-    <figure data-category="hanuman">
-      <img src="images/hanuman-silver.jpg" loading="lazy" alt="Sri Hanuman">
-      <figcaption>Sri Hanuman</figcaption>
-    </figure>
-
-    <figure data-category="hanuman">
-      <img src="hanuman-arch.jpg" loading="lazy" alt="Hanuman Temple">
-      <figcaption>Hanuman Temple</figcaption>
-    </figure>
-
-    <figure data-category="festivals">
-      <img src="images/utsava-2.jpg" loading="lazy" alt="Temple festival">
-      <figcaption>Temple Celebrations</figcaption>
-    </figure>
-
-    <figure data-category="festivals">
-      <img src="images/hanuman-relief.jpg" loading="lazy" alt="Hanuman relief">
-      <figcaption>Hanuman Relief</figcaption>
-    </figure>
-
-  </div>
-
-</div>
-</section>
-
-<!-- VISIT -->
-
-<section id="visit">
-<div class="wrap">
-
-  <div class="eyebrow">We Welcome You</div>
-  <h2>Plan Your Visit</h2>
-
-  <p class="lead">
-    Visit the sacred shrines of Sri Venkataramana and Sri Hanuman in Moodbidri and experience the devotion and traditions of Mooduvenupura.
-  </p>
-
-  <div class="split" style="margin-top:35px">
-
-    <div class="vc">
-
-      <div>
-        <small>Address</small>
-        <p>Aramane Bagilu Road, Moodbidri, Dakshina Kannada, Karnataka, India.</p>
-      </div>
-
-      <div>
-        <small>Temple Timings</small>
-        <p>
-          Sri Venkataramana: 6:00 AM – 12:30 PM and 6:00 PM – 7:30 PM.<br>
-          Sri Hanuman: 7:00 AM – 2:30 PM and 6:00 PM – 8:30 PM.
-        </p>
-      </div>
-
-      <div>
-        <small>Office Timings</small>
-        <p>9:30 AM – 6:30 PM</p>
-      </div>
-
-      <div>
-        <small>Contact</small>
-        <p><a href="tel:+919945992699">+91 99459 92699</a></p>
-      </div>
-
-      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Shree+Venkataramana+Temple+Moodbidri" target="_blank" rel="noopener">
-        Get Directions
-      </a>
-
-    </div>
-
-    <div class="slot" style="min-height:400px">
-      <iframe
-        title="Sri Venkataramana Temple location"
-        src="https://maps.google.com/maps?q=Shree%20Venkataramana%20Temple%20Moodbidri&t=&z=15&ie=UTF8&iwloc=&output=embed"
-        width="100%"
-        height="100%"
-        style="position:absolute;inset:0;border:0"
-        loading="lazy"
-        referrerpolicy="no-referrer-when-downgrade">
-      </iframe>
-    </div>
-
-  </div>
-
-</div>
-</section>
-
-<!-- FOOTER -->
-
-<footer>
-<div class="wrap">
-
+<footer><div class="wrap">
   <div class="g">
-
-    <div>
-      <h3>Sri Venkataramana Temple</h3>
-      <p>
-        Mooduvenupura<br>
-        Moodbidri, Dakshina Kannada<br>
-        Karnataka, India.
-      </p>
-    </div>
-
-    <div>
-      <h3>Quick Links</h3>
-      <a href="#about">About Us</a>
-      <a href="#temples">Our Temples</a>
-      <a href="#festivals">Festivals</a>
-      <a href="#seva">Seva</a>
-      <a href="#rates">Seva Rates</a>
-      <a href="#gallery">Gallery</a>
-    </div>
-
-    <div>
-      <h3>Contact</h3>
-      <a href="tel:+919945992699">+91 99459 92699</a>
-      <a href="#visit">Visit the Temple</a>
-      <a href="https://www.google.com/maps/search/?api=1&query=Shree+Venkataramana+Temple+Moodbidri" target="_blank" rel="noopener">Get Directions</a>
-    </div>
-
+    <div><h3>Sri Venkataramana &amp; Sri Hanuman Temples</h3>Moodbidri, Karnataka 574227</div>
+    <div><h3>Explore</h3><a href="#about">About</a><a href="#festivals">Festivals</a><a href="#seva">Seva</a><a href="#gallery">Gallery</a></div>
+    <div><h3>Follow</h3><a href="https://www.instagram.com/svtshtmoodbidri/">Instagram</a><a href="https://www.youtube.com/@svtshtmoodbidri-v4i">YouTube</a><a href="https://www.facebook.com/profile.php?id=100079350797678">Facebook</a></div>
   </div>
-
-  <small>
-    © <span id="year"></span> Sri Venkataramana Temple, Moodbidri. All Rights Reserved.
-  </small>
-
-</div>
-</footer>
-
-<!-- LIGHTBOX -->
-
-<div id="lb" role="dialog" aria-modal="true" aria-label="Image preview">
-  <img src="" alt="Temple gallery preview">
-</div>
-
-<!-- JAVASCRIPT -->
+  <small>© 2026 Sri Venkataramana Temple, Moodbidri</small>
+</div></footer>
 
 <script>
-(function() {
-
-  var loader = document.getElementById('loader');
-  var v = document.getElementById('heroVideo');
-  var hidden = false;
-
-  function hide() {
-    if (hidden) return;
-    hidden = true;
-    loader.classList.add('done');
-  }
-
-  window.addEventListener('load', hide);
-
-  if (v) {
-    v.addEventListener('loadeddata', hide);
-  }
-
-  setTimeout(hide, 4000);
-
-  if (v) {
-
-    v.muted = true;
-    v.setAttribute('muted', '');
-    v.setAttribute('playsinline', '');
-
-    var p = v.play();
-
-    if (p && p.catch) {
-      p.catch(function() {
-
-        var kick = function() {
-          v.play().catch(function(){});
-
-          ['touchstart','click','scroll'].forEach(function(e) {
-            window.removeEventListener(e, kick);
-          });
-        };
-
-        ['touchstart','click','scroll'].forEach(function(e) {
-          window.addEventListener(e, kick, {passive:true});
-        });
-
-      });
-    }
-
-    document.addEventListener('visibilitychange', function() {
-      if (!document.hidden) {
-        v.play().catch(function(){});
-      }
-    });
-  }
-
-  // GALLERY FILTER
-
-  var filters = document.querySelectorAll('.chips button');
-  var figures = document.querySelectorAll('.mas figure');
-
-  filters.forEach(function(button) {
-
-    button.addEventListener('click', function() {
-
-      filters.forEach(function(b) {
-        b.classList.remove('on');
-      });
-
-      button.classList.add('on');
-
-      var filter = button.dataset.filter;
-
-      figures.forEach(function(figure) {
-
-        var category = figure.dataset.category;
-
-        figure.style.display =
-          filter === 'all' || category === filter
-          ? ''
-          : 'none';
-
-      });
-
-    });
-
-  });
-
-  // LIGHTBOX
-
-  var lb = document.getElementById('lb');
-  var lbImg = lb.querySelector('img');
-
-  document.querySelectorAll('.mas figure img').forEach(function(img) {
-
-    img.addEventListener('click', function() {
-      lbImg.src = img.src;
-      lbImg.alt = img.alt;
-      lb.classList.add('on');
-    });
-
-  });
-
-  lb.addEventListener('click', function() {
-    lb.classList.remove('on');
-    lbImg.src = '';
-  });
-
-  document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') {
-      lb.classList.remove('on');
-      lbImg.src = '';
-    }
-  });
-
-  // FOOTER YEAR
-
-  document.getElementById('year').textContent =
-    new Date().getFullYear();
-
-})();
+document.querySelectorAll('.slot img').forEach(function(i){
+  function h(){i.style.display='none'}
+  i.addEventListener('error',h);
+  if(i.complete&&i.naturalWidth===0)h();
+});
+var lb=document.getElementById('lb'),li=lb.querySelector('img');
+document.querySelectorAll('#galx img').forEach(function(i){i.addEventListener('click',function(){li.src=i.src;lb.classList.add('on')})});
+lb.addEventListener('click',function(){lb.classList.remove('on')});
+document.querySelectorAll('.chips button').forEach(function(b){b.addEventListener('click',function(){
+document.querySelectorAll('.chips button').forEach(function(x){x.classList.toggle('on',x===b)});
+document.querySelectorAll('#galx [data-g]').forEach(function(f){f.style.display=(b.dataset.f==='all'||f.dataset.g.indexOf(b.dataset.f)>-1)?'':'none'})})});
 </script>
-
 </body>
 </html>
