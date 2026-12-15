@@ -1,17 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="icon" type="image/png" href="./favicon.png">
-<link rel="apple-touch-icon" href="./favicon.png">
 <meta charset="utf-8">
 <title>Sri Venkataramana Temple · Moodbidri</title>
 <meta name="claude:search" content="Website for Sri Venkataramana Temple and Sri Hanuman Temple in Moodbidri, Karnataka. Visitors read the temple history, festivals, seva appeal, gallery and visiting details. Warm maroon, saffron and gold look with a full-screen video hero; a temple homepage template.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#fbf5ea">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<!-- FAVICON: one clean set. Put favicon.png (square, at least 192x192) in the same folder as this file.
+     The ?v=2 forces browsers to fetch it again. Change to ?v=3 next time you replace the icon. -->
+<link rel="icon" type="image/png" href="/favicon.png?v=2">
+<link rel="shortcut icon" href="/favicon.png?v=2">
+<link rel="apple-touch-icon" href="/favicon.png?v=2">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
@@ -39,94 +41,74 @@ nav a:hover{color:var(--gold)}
 .btn{display:inline-block;padding:13px 26px;border-radius:99px;background:var(--saffron);color:#fff;text-decoration:none;font-weight:600;font-size:15px;border:1.5px solid var(--saffron)}
 .btn.ghost{background:transparent;border-color:#ffffffaa}
 
-/* ---------- HERO (text sits low and smaller so the deity stays visible) ---------- */
-
-/* ---------- HERO (text positioned above deity) ---------- */
+/* ================= HERO ================= */
 .hero{
   position:relative;
   height:100vh;
   min-height:560px;
-  display:flex;
-  align-items:flex-start;
-  justify-content:center;
+  overflow:hidden;
+  isolation:isolate;
   text-align:center;
   color:#fff;
-  overflow:hidden;
   background:radial-gradient(circle at 50% 30%,#8a2a14,#3a0a0c 70%);
 }
-/* HERO SECTION */
-.hero {
-  position: relative;
-  min-height: 100vh;
-  overflow: hidden;
-  isolation: isolate;
-}
 
-/* HIDE ONLY A SMALL BOTTOM STRIP */
-.hero::after {
-  content: "";
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  height: 12px;
-  background: #4a0f12;
-  z-index: 1;
-  pointer-events: none;
-}
-
-/* BACKGROUND VIDEO (only the watermark corner is trimmed) */
-.hero-video {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;          /* was 90%; taller means less vertical cropping */
-  overflow: hidden;
-}
-
-.hero-video video {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: calc(100% + 40px);   /* extends 40px past the right edge */
-  height: calc(100% + 40px);  /* extends 40px past the bottom edge */
-  max-width: none;
-  object-fit: cover;
-  object-position: center 30%; /* shows more of the crown, less of the bottom */
-  transform: none;
-}
-
-/* HERO TEXT AND BUTTONS */
-.hero-content {
-  position: relative;
-  z-index: 2;
-}
-
+/* Dark gradient over the video so the text and buttons stay readable */
 .hero::after{
   content:"";
   position:absolute;
   inset:0;
+  z-index:1;
+  pointer-events:none;
   background:linear-gradient(#1a0505cc,#1a050500 45%,#1a050555);
 }
 
-.hero .in{
-  position:relative;
-  z-index:2;
-  padding:clamp(110px,15vh,160px) 20px 0;
-  max-width:760px;
-  margin:0 auto;
+/* BACKGROUND VIDEO
+   The video is drawn a little bigger than the hero and pinned to the top-left,
+   so the extra bit falls off the RIGHT and BOTTOM edges and gets clipped.
+   That hides a watermark in those corners without zooming into the picture.
+
+   Tune these two numbers:
+   --trim-right  = pixels removed from the right edge
+   --trim-bottom = pixels removed from the bottom edge
+   Watermark still visible? Increase them (60px, 80px, 100px).  */
+.hero-video{
+  --trim-right:40px;
+  --trim-bottom:60px;
+  position:absolute;
+  inset:0;
+  z-index:0;
+  overflow:hidden;
+}
+.hero-video video{
+  position:absolute;
+  top:0;
+  left:0;
+  width:calc(100% + var(--trim-right));
+  height:calc(100% + var(--trim-bottom));
+  max-width:none;
+  object-fit:cover;
+  object-position:center 30%;   /* 0% = show top of video, 50% = middle, 100% = bottom */
+  transform:none;
 }
 
-.hero .eyebrow{color:#fff;}
-.hero .hero-kicker{color:var(--saffron);}
-
+/* Heading at the top */
+.hero .in{
+  position:absolute;
+  top:12%;
+  left:50%;
+  transform:translateX(-50%);
+  width:min(100%,800px);
+  padding:0 20px;
+  z-index:3;
+}
+.hero .eyebrow{color:#fff}
+.hero .hero-kicker{color:var(--saffron)}
 .hero h1,.hero h2{
   font-size:clamp(30px,4.4vw,80px);
   margin:8px 0 6px;
   text-shadow:0 2px 16px #000a;
 }
-
 .hero p{
   font-size:clamp(14px,1.3vw,17px);
   opacity:.95;
@@ -139,20 +121,28 @@ nav a:hover{color:var(--gold)}
   text-shadow:0 1px 8px #000b;
 }
 
-.hero .btns{
+/* Buttons at the bottom */
+.hero-bottom{
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:45px;
   display:flex;
-  gap:12px;
   justify-content:center;
+  padding:0 16px;
+  z-index:5;
+}
+.hero-bottom .btns{
+  display:flex;
+  justify-content:center;
+  gap:12px;
   flex-wrap:wrap;
 }
-
 .hero .btn{
   padding:11px 22px;
   font-size:14px;
 }
-/* ------------------------------------------------------ */
-
-/* ------------------------------------------------------------------------------- */
+/* ================= END HERO ================= */
 
 .tick{background:var(--maroon);color:#f3dfae;overflow:hidden;white-space:nowrap;padding:14px 0;font:600 18px var(--serif);letter-spacing:.04em}
 .tick div{display:inline-block;animation:m 38s linear infinite}
@@ -218,85 +208,49 @@ footer small{display:block;margin-top:30px;opacity:.6}
 .don img{width:280px;max-width:100%;border-radius:16px;display:block}.don h3{font-size:36px;color:#fff;margin:6px 0 8px}.don p{margin:0;opacity:.9;max-width:480px}
 @media(max-width:760px){.rates,.don{grid-template-columns:1fr}.don{padding:22px}.don img{margin:0 auto}}
 
-
-/* HERO TEXT AND BUTTON POSITIONING */
-.hero .in {
-    position: absolute;
-    top: 12%;
-    left: 50%;
-    transform: translateX(-50%);
-    width: min(100%, 800px);
-    padding: 0 20px;
-    z-index: 3;
+/* MOBILE HERO ONLY - DESKTOP IS UNCHANGED */
+@media (max-width:760px){
+  .hero{
+    height:100svh;
+    min-height:650px;
+  }
+  .hero-video{
+    --trim-right:30px;
+    --trim-bottom:50px;
+  }
+  .hero .in{
+    top:12%;
+    padding:0 18px;
+  }
+  .hero .eyebrow{
+    font-size:10px;
+    letter-spacing:.16em;
+  }
+  .hero h1{
+    font-size:clamp(32px,8vw,42px);
+    line-height:1.08;
+  }
+  .hero p{
+    font-size:20px;
+    line-height:1.5;
+  }
+  .hero-bottom{
+    bottom:110px;
+  }
+  .hero-bottom .btns{
+    flex-direction:row;
+    gap:10px;
+  }
+  .hero-bottom .btn{
+    padding:11px 16px;
+    font-size:13px;
+    white-space:nowrap;
+  }
 }
-
-.hero-bottom {
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 45px;
-    display: flex;
-    justify-content: center;
-    padding: 0 16px;
-    z-index: 5;
-}
-
-.hero-bottom .btns {
-    display: flex;
-    justify-content: center;
-    gap: 12px;
-    flex-wrap: wrap;
-}
-
-/* MOBILE LAYOUT ONLY - DESKTOP IS UNCHANGED */
-@media (max-width: 760px) {
-    .hero {
-        height: 100svh;
-        min-height: 650px;
-    }
-
-    .hero .in {
-        top: 12%;
-        padding: 0 18px;
-    }
-
-    .hero .eyebrow {
-        font-size: 10px;
-        letter-spacing: .16em;
-    }
-
-    .hero h1 {
-        font-size: clamp(32px, 8vw, 42px);
-        line-height: 1.08;
-    }
-
-    .hero p {
-        font-size: 20px;
-        line-height: 1.5;
-    }
-
-    .hero-bottom {
-        bottom: 110px;
-    }
-
-    .hero-bottom .btns {
-        flex-direction: row;
-        gap: 10px;
-    }
-
-    .hero-bottom .btn {
-        padding: 11px 16px;
-        font-size: 13px;
-        white-space: nowrap;
-    }
-}
-
 </style>
 </head>
 <body>
 <header><b><a class="brand-link" href="./" aria-label="Sri Venkataramana Temple home">Sri Venkataramana Temple</a></b><nav><a href="#about">About</a><a href="#temples">Temples</a><a href="#festivals">Festivals</a><a href="#seva">Seva</a><a href="#rates">Rates</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a></nav></header>
-
-
 
 <div class="hero">
   <div class="hero-video">
@@ -304,23 +258,22 @@ footer small{display:block;margin-top:30px;opacity:.6}
       <source src="videos/hero.mp4" type="video/mp4">
     </video>
   </div>
-  <div class="in"> ... </div>
 
-  <!-- Heading and description at top -->
+  <!-- Heading at top -->
   <div class="in">
     <div class="eyebrow hero-kicker">Mooduvenupura</div>
     <h1>Sri Venkataramana Temple</h1>
     <div class="eyebrow hero-location">Moodbidri · Dakshina Kannada</div>
   </div>
-<div class="hero-bottom">
+
+  <!-- Buttons at bottom -->
+  <div class="hero-bottom">
     <div class="btns">
-        <a class="btn" href="#seva">Offer Seva</a>
-        <a class="btn ghost" href="#visit">Plan Your Visit</a>
+      <a class="btn" href="#seva">Offer Seva</a>
+      <a class="btn ghost" href="#visit">Plan Your Visit</a>
     </div>
+  </div>
 </div>
-</div>
-
-
 
 <div class="tick"><div>
   <span>Stone temple consecrated in 2011, Sahasra Kumbhabhisheka in 2012</span><span>75 years of Ekaha Bhajane in 2025</span><span>Lakshadeepotsava on Kartika Hunnime</span><span>Karnik Hanumantu, about 5,000 tender coconuts offered daily</span>
@@ -399,7 +352,6 @@ footer small{display:block;margin-top:30px;opacity:.6}
   <div class="team"><div><small>Administration Mukteshwar</small><b>G. Umesh Pai</b></div><div><small>Treasurer</small><b>M. Shivananda Prabhu</b></div><div><small>Advocate Member of Council</small><b>K. Manoj Shenoy</b></div><div><small>Advocate Member of Council</small><b>B. Raghavendra Kamath</b></div><div><small>Advocate Member of Council</small><b>M. Rajesh Mallya</b></div><div><small>Trustee</small><b>I. Raghavendra Prabhu</b></div><div><small>Trustee</small><b>K. Dayananda Pai</b></div><div><small>Trustee</small><b>K. Panduranga Pai</b></div><div><small>Trustee</small><b>Bhaskar Pai</b></div><div><small>Trustee</small><b>M. Ashok Mallya</b></div><div><small>Trustee</small><b>Shantaram Kudva</b></div><div><small>Trustee</small><b>T. Raghuveer Shenoy</b></div><div><small>Trustee</small><b>P. Ramnath Bhat</b></div><div><small>Trustee</small><b>M. Jnaneshwar Pai</b></div><div><small>Pradhan Archak</small><b>M. Harish Bhat</b></div></div>
 </div></section>
 
-
 <section id="visit"><div class="wrap">
   <div>
     <div class="eyebrow">Visit</div>
@@ -410,7 +362,6 @@ footer small{display:block;margin-top:30px;opacity:.6}
     ✉️ <a href="mailto:svtshtmoodbidri@gmail.com">svtshtmoodbidri@gmail.com</a></p>
   </div>
 </div></section>
-
 
 <footer><div class="wrap">
   <div class="g">
