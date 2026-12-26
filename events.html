@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Recent Events · Sri Venkataramana Temple, Moodbidri</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Photos from recent celebrations at Sri Venkataramana Temple, Moodbidri: lamp-lit rangoli, floral alankara and festival decorations.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#fbf5ea;--card:#fff;--ink:#2a1410;--mute:#6f5a52;--maroon:#4a0f12;--saffron:#e8871e;--gold:#c9a24b;--line:#e8dcc4;
+--serif:'Cormorant Garamond',Georgia,serif;--sans:'Inter',system-ui,sans-serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a0c0b;--card:#26120f;--ink:#f3e9d8;--mute:#bda99a;--line:#3d231d}}
+:root[data-theme="dark"]{--bg:#1a0c0b;--card:#26120f;--ink:#f3e9d8;--mute:#bda99a;--line:#3d231d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans)}
+h1,h2,h3{font-family:var(--serif);line-height:1.1;margin:0}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:70px 0}
+.eyebrow{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--saffron);font-weight:600}
+h2{font-size:clamp(32px,5vw,50px);margin:8px 0 14px}
+.lead{color:var(--mute);max-width:640px}
+
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:20;padding:calc(12px + env(safe-area-inset-top,0px)) 20px 12px;display:flex;justify-content:space-between;align-items:center;background:var(--maroon);color:#fff;box-shadow:0 2px 14px #0005}
+header b{font:600 20px var(--serif);letter-spacing:.02em}
+header .brand-link{color:inherit;text-decoration:none}
+header .brand-link:hover{color:var(--gold)}
+nav{display:flex;gap:22px;font-size:14px}
+nav a{text-decoration:none;opacity:.9}
+nav a:hover,nav a.on{color:var(--gold);opacity:1}
+.btn{display:inline-block;padding:13px 26px;border-radius:99px;background:var(--saffron);color:#fff;text-decoration:none;font-weight:600;font-size:15px;border:1.5px solid var(--saffron)}
+.btn.ghost{background:transparent;border-color:#ffffffaa}
+
+/* page hero */
+.phero{position:relative;overflow:hidden;color:#fff;text-align:center;padding:calc(150px + env(safe-area-inset-top,0px)) 20px 90px;background:radial-gradient(circle at 50% 0%,#8a2a14,#3a0a0c 75%)}
+.phero::before{content:"";position:absolute;inset:0;background:url(images/event-narasimha-rangoli.jpg) center/cover;opacity:.28}
+.phero::after{content:"";position:absolute;inset:0;background:linear-gradient(#1a050588,#1a0505dd)}
+.phero .in{position:relative;z-index:2;max-width:760px;margin:0 auto}
+.phero h1{font-size:clamp(40px,7vw,72px);margin:10px 0 12px;text-shadow:0 2px 16px #000a}
+.phero p{opacity:.92;margin:0 auto 24px;max-width:560px}
+.phero .eyebrow{color:var(--gold)}
+
+/* featured event */
+.feat{display:grid;grid-template-columns:1.15fr 1fr;gap:44px;align-items:center}
+.feat figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:0 14px 40px #0003;cursor:zoom-in;background:#2a1410}
+.feat img{display:block;width:100%;height:auto}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.tags span{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:99px;background:var(--card);border:1px solid var(--line);color:var(--saffron)}
+
+/* event groups */
+.alt{background:var(--card);border-block:1px solid var(--line)}
+.grp{margin-top:40px}
+.grp h3{font-size:32px;margin-bottom:6px}
+.grp .sub{color:var(--mute);margin:0 0 18px;font-size:15px}
+.mas{columns:3 260px;column-gap:14px}
+.mas figure{margin:0 0 14px;break-inside:avoid;position:relative;border-radius:14px;overflow:hidden;cursor:zoom-in;background:#2a1410}
+.mas img{display:block;width:100%;height:auto;transition:transform .5s}
+.mas figure:hover img{transform:scale(1.04)}
+.mas figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 12px 10px;font-size:13px;color:#fff;background:linear-gradient(#0000,#000c)}
+
+/* CTA */
+.cta{background:linear-gradient(135deg,#4a0f12,#7a2412);color:#fbeed2;border-radius:26px;padding:44px;text-align:center;display:grid;justify-items:center;gap:16px}
+.cta h2{color:#fff;margin:0}
+.cta p{margin:0;opacity:.9;max-width:560px}
+.cta .row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+
+/* footer */
+footer{background:var(--maroon);color:#e8d5b0;padding:46px 0 30px}
+footer .g{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+footer h3{font-size:24px;color:#fff;margin-bottom:8px}
+footer a{display:block;text-decoration:none;opacity:.9;margin:4px 0}
+footer a:hover{color:var(--gold)}
+footer small{display:block;margin-top:30px;opacity:.6}
+
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:50;background:#000e;display:none;align-items:center;justify-content:center;padding:20px;cursor:zoom-out;flex-direction:column;gap:12px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:calc(100% - 40px);border-radius:8px}
+#lb p{margin:0;color:#f3dfae;font-size:14px;text-align:center}
+
+@media(max-width:760px){
+  nav{display:none}
+  section{padding:50px 0}
+  .feat,footer .g{grid-template-columns:1fr}
+  .feat{gap:26px}
+  .mas{columns:2 150px}
+  .cta{padding:30px 20px}
+  .phero{padding-bottom:60px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <b><a class="brand-link" href="index.html" aria-label="Sri Venkataramana Temple home">Sri Venkataramana Temple</a></b>
+  <nav>
+    <a href="index.html#about">About</a>
+    <a href="index.html#temples">Temples</a>
+    <a href="index.html#festivals">Festivals</a>
+    <a href="index.html#seva">Seva</a>
+    <a href="index.html#rates">Rates</a>
+    <a href="events.html" class="on">Recent Events</a>
+    <a href="index.html#gallery">Gallery</a>
+    <a href="index.html#visit">Visit</a>
+  </nav>
+</header>
+
+<div class="phero">
+  <div class="in">
+    <div class="eyebrow">Moodbidri · Dakshina Kannada</div>
+    <h1>Recent Events</h1>
+    <p>Glimpses of recent celebrations at Sri Venkataramana Temple: lamp-lit rangoli, flower alankara and festive decorations.</p>
+    <a class="btn" href="#photos">View Photos</a>
+  </div>
+</div>
+
+<!-- FEATURED -->
+<section>
+  <div class="wrap feat">
+    <figure data-cap="Special floral alankara during Ekaha Bhajane">
+      <img src="images/event-red-curtain-alankara.jpg" alt="Deity decorated with marigold and tulasi garlands against a red curtain" decoding="async">
+    </figure>
+    <div>
+      <div class="eyebrow">Vaikuntha Ekadashi</div>
+      <h2>76th Year of Ekaha Bhajane</h2>
+      <p class="lead">Day-and-night bhajan mahotsava with special floral alankara at both temples.</p>
+      <div class="tags"><span>Ekaha Bhajane</span><span>Alankara</span><span>Vaikuntha Ekadashi</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="photos" class="alt">
+  <div class="wrap">
+    <div class="eyebrow">Photo Gallery</div>
+    <h2>Highlights</h2>
+    <p class="lead">Tap any photo to view it larger.</p>
+
+    <div class="grp">
+      <h3>Lamps &amp; Rangoli</h3>
+      <p class="sub">Coloured-powder rangoli and rows of lit lamps.</p>
+      <div class="mas">
+        <figure><img loading="lazy" decoding="async" src="images/event-vishnu-rangoli.jpg" alt="Rangoli with a lotus design surrounded by lamps"><figcaption>Lotus rangoli with lamps</figcaption></figure>
+        <figure><img loading="lazy" decoding="async" src="images/event-night-lamps.jpg" alt="Temple mantapa lit by rows of lamps at night"><figcaption>Rows of lamps in the mantapa</figcaption></figure>
+        <figure><img loading="lazy" decoding="async" src="images/event-garuda-mantapa.jpg" alt="Garuda in front of the carved wooden temple entrance"><figcaption>Garuda, decorated for the occasion</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="grp">
+      <h3>Flower Alankara</h3>
+      <p class="sub">Deities adorned with garlands of jasmine, marigold and chrysanthemum.</p>
+      <div class="mas">
+        <figure><img loading="lazy" decoding="async" src="images/event-red-curtain-alankara.jpg" alt="Deity framed by marigold garlands against a red curtain"><figcaption>Marigold and tulasi garlands</figcaption></figure>
+        <figure><img loading="lazy" decoding="async" src="images/event-silver-frame.jpg" alt="Deity in silver frame decorated with flowers"><figcaption>Silver prabhavali, fully garlanded</figcaption></figure>
+        <figure><img loading="lazy" decoding="async" src="images/event-floral-ganesha.jpg" alt="Close view of floral decoration around a small golden deity"><figcaption>Floral alankara in detail</figcaption></figure>
+        <figure><img loading="lazy" decoding="async" src="images/event-floral-deity.jpg" alt="Golden deity framed by white and purple garlands"><figcaption>Jasmine and aster garlands</figcaption></figure>
+        <figure><img loading="lazy" decoding="async" src="images/event-sanctum-doors.jpg" alt="Sanctum doorway hung with flower garlands"><figcaption>The sanctum doorway</figcaption></figure>
+        <figure><img loading="lazy" decoding="async" src="images/event-deepa-lamp.jpg" alt="Brass lamp wrapped in colourful garlands with lit wicks"><figcaption>Deepa lamp with garlands</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section>
+  <div class="wrap">
+    <div class="cta">
+      <div class="eyebrow">Join Us</div>
+      <h2>Be Part of the Next Celebration</h2>
+      <p>Visit the temple, offer a seva, or call the temple office for details on upcoming festivals.</p>
+      <div class="row">
+        <a class="btn" href="tel:+919945992699">Call the Temple Office</a>
+        <a class="btn ghost" href="index.html#festivals">See Festivals</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="g">
+      <div><h3>Sri Venkataramana Temple</h3><span>Aramane Bagilu Road, Moodbidri, Dakshina Kannada</span></div>
+      <div><h3>Explore</h3><a href="index.html#about">About</a><a href="index.html#festivals">Festivals</a><a href="index.html#rates">Seva Rates</a><a href="events.html">Recent Events</a></div>
+      <div><h3>Contact</h3><a href="tel:+919945992699">+91 99459 92699</a><a href="https://www.google.com/maps/search/?api=1&query=Shree+Venkataramana+Temple+Moodbidri">Get directions</a></div>
+    </div>
+    <small>© Sri Venkataramana Temple, Moodbidri</small>
+  </div>
+</footer>
+
+<div id="lb"><img alt=""><p></p></div>
+
+<script>
+(function(){
+  var lb=document.getElementById('lb'),im=lb.querySelector('img'),cp=lb.querySelector('p');
+  document.querySelectorAll('figure').forEach(function(f){
+    f.addEventListener('click',function(){
+      var i=f.querySelector('img'),c=f.querySelector('figcaption');
+      im.src=i.src; im.alt=i.alt; cp.textContent=f.dataset.cap||(c?c.textContent:'');
+      lb.classList.add('on');
+    });
+  });
+  function close(){lb.classList.remove('on');}
+  lb.addEventListener('click',close);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+})();
+</script>
+</body>
+</html>
